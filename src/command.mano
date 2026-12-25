@@ -1,0 +1,189 @@
+# COMMAND.COM: lo primero que se ejecuta. MSX-DOS carga siempre un fichero con este nombre, y aqui no es su interprete de ordenes sino la presentacion del
+# juego. Los nombres y los comentarios son nuestros.
+D 0x0129 0x527B imagenes_dif TITLE.DIF: los trozos que cambian en la pantalla del titulo, uno detras de otro, con x, y, ancho y alto delante
+D 0x527B 0x532D filas_origen Donde empieza cada una de las 89 filas de ORIGIN.BIN
+D 0x532D 0x61C7 origen ORIGIN.BIN: el logotipo de Origin, 89 filas de 42 bytes, un bit por punto
+D 0x61C7 0x86BB bandas Las 55 filas de la pantalla que se vuelven a pintar para que el logotipo se abra en dos
+D 0x86BB 0x86BD puntero_dif
+D 0x86BD 0x86BF fichero_titulo
+D 0x86BF 0x86C1 donde_en_vram
+D 0x86C1 0x86C3 byte_de_antes
+D 0x86C3 0x86C5 repetidos
+D 0x86C5 0x86C7 cuantos_van
+D 0x86F9 0x86FB color_f9
+D 0x86FB 0x86FD color_fb
+D 0x86FD 0x86FF color_fd
+D 0x8C37 0x8C3B mascaras Los bits de un byte
+D 0x8C3B 0x8C5D polinomios El que hace que el registro de desplazamiento pase una vez por todos los puntos, segun los bits que hagan falta
+D 0x9424 0x9444 paleta Los 16 colores
+F 0x9424 w8
+D 0xB66F 0xB72D m_notas El periodo de cada nota del PSG
+F 0xB66F w12
+D 0xB72E 0xB740 m_suelto Aqui hay restos: F1 C1 D1 E1 C3 D5 9A son los ultimos bytes de la rutina de detras (pop af, pop bc, pop de, pop hl, jp 0x9AD5), de cuando ocupaba otro sitio
+D 0xB79E 0xB7AE clave_del_disco "Ultima I MSX2" y tres 0xF7: lo que tiene que haber en el ultimo sector
+L 0x0100 arranque
+L 0x0103 arranque_c
+L 0x8811 rotulo_de_creditos
+L 0x8939 paginas Que pagina se ve y en cual se dibuja: 0 la 0 en las dos, 1 se ve la 1, 2 se dibuja en la 1, 3 la 1 en las dos
+L 0x896B descomprime_titulo TITLE.BIN a la VRAM: dos bytes iguales seguidos llevan detras cuantos son en total (0 es 256)
+L 0x8A34 carga_imagenes
+L 0x8AEF pinta_trozo
+L 0x8B3E pinta_seis_trozos
+L 0x8B63 anima_titulo Quince relampagos, con pausas al azar, si no se toca una tecla
+L 0x8BFC guarda_bandas
+L 0x8C5D cuantos_bits
+L 0x8C70 pinta_cuatro_puntos
+L 0x8D5A funde Pinta todos los puntos del dibujo en un orden que parece al azar: un registro de desplazamiento con realimentacion
+L 0x8E02 funde_logotipo
+L 0x8E82 abre_logotipo
+L 0x9114 pasa_al_menu
+L 0x929B eslogan
+L 0x938C pon_logotipo
+L 0x93BA presenta
+L 0x940D principal
+L 0x9444 prepara_pantalla SCREEN 7 y los 16 colores
+L 0x9478 carga_letras FONT.BIN, a la VRAM, desde la 0x1D400: 256 letras de 8 x 16
+L 0x94D5 espera
+L 0x94F0 empieza_musica
+L 0x94FB acaba_musica
+L 0x94FF musica
+L 0x9537 pon_pagina
+L 0x9545 pantalla_de_texto
+L 0x954C pon_bloque
+L 0x9675 vdp_empieza_envio
+L 0x9684 lee_bloque
+L 0x9770 ancho_4_bits
+L 0x9782 ancho_2_bits
+L 0x97A7 rectangulo
+L 0x985A punto
+L 0x98A1 pon_color_de_paleta
+L 0x98AC colores
+L 0x98BE vram_pon_byte
+L 0x98C4 vram_direccion
+L 0x98CE rectangulo_msx1
+L 0x98E2 vdp_libre_36
+L 0x98E4 vdp_libre
+L 0x9907 vram_banco
+L 0x9935 vdp_estado_0
+L 0x9936 vdp_estado
+L 0x993E puerto_del_vdp
+L 0x9950 azar
+L 0x9970 multiplica_alto
+L 0x9987 borra_pantalla
+L 0x998F lee_letra
+L 0x9996 modo_de_pantalla
+L 0x99AC enciende_pantalla
+L 0x99B3 apaga_pantalla
+L 0x99BA vuelta_subrom
+L 0x99EB llama_subrom
+L 0x9A1A vuelta_basic
+L 0x9A4B llama_basic
+L 0x9A7A llama_bios
+L 0x9AD5 _main argc, argv y las redirecciones de la linea de ordenes
+L 0x9D01 al_salir
+L 0x9DF5 quita_comillas
+L 0x9E7B execl Carga otro programa del disco y le da el mando
+L 0x9EA7 execv
+L 0x9EF6 ejecuta
+L 0x9F67 argumento_a_fcb
+L 0x9F8B anade_argumento
+L 0x9FCF nombre_del_programa
+L 0xA00B salta_blancos
+L 0xA018 exit
+L 0xA040 fputs
+L 0xA067 fopen
+L 0xA2D7 que_dispositivo
+L 0xA364 mismo_nombre
+L 0xA393 cierra_todo
+L 0xA3DC fclose
+L 0xA452 fgetc
+L 0xA49F ungetc
+L 0xA502 getc
+L 0xA57F fputc
+L 0xA5B5 putc
+L 0xA62E llena_buffer
+L 0xA69B fflush
+L 0xA794 creat
+L 0xA7E7 open
+L 0xA84D close
+L 0xA87D lseek
+L 0xA924 read
+L 0xA963 write
+L 0xA9A0 rename
+L 0xAA01 unlink
+L 0xAA3E fcb_a_nombre
+L 0xAA97 nombre_a_fcb
+L 0xAAF7 unidad_valida
+L 0xAB25 parte_nombre
+L 0xABA0 copia_parte
+L 0xABE2 letra_de_nombre
+L 0xAC2C fcb_nuevo
+L 0xAC71 suelta_fcb
+L 0xAC8B fcb_de
+L 0xADD6 lee_del_teclado
+L 0xAE44 hay_tecla
+L 0xAE4E alloc
+L 0xAF1C free
+L 0xB020 sbrk
+L 0xB053 strcpy
+L 0xB05E toupper
+L 0xB067 vigila_errores
+L 0xB06C deja_de_vigilar
+L 0xB071 engancha_ctrl_c
+L 0xB07E engancha_errores
+L 0xB08B quita_ctrl_c
+L 0xB092 quita_errores
+L 0xB099 error_de_disco
+L 0xB0AB ctrl_c
+L 0xB0CB salta_a_manejador
+L 0xB0D2 setjmp
+L 0xB0E5 longjmp
+L 0xB0F5 cargador Se copia a la pila y lee el programa nuevo encima del viejo
+L 0xB129 memset BC bytes desde HL con E
+L 0xB134 memcpy BC bytes de HL a DE
+L 0xB13B bdos La funcion A de MSX-DOS
+L 0xB141 compara_con_signo HL con DE: acarreo si HL es menor
+L 0xB14F desplaza_derecha HL, B veces
+L 0xB158 divide_sin_signo HL entre DE; el resto, en DE
+L 0xB174 multiplica HL por DE
+L 0xB186 mete_en_pila_4
+L 0xB192 mete_en_pila_n
+L 0xB199 pila_8
+L 0xB19F pila_6
+L 0xB1A5 pila_4
+L 0xB1AB saca_de_pila La palabra que esta tan honda en la pila como dicen los dos bytes de detras de la llamada
+L 0xB1B2 pila_n
+L 0xB1B8 pon_texto El texto HL, del color E, donde este el cursor
+L 0xB261 pon_letra
+L 0xB26A situa El cursor en la columna HL y el renglon DE
+L 0xB2CF m_prepara
+L 0xB2D2 m_calla
+L 0xB2D5 m_carga
+L 0xB2D8 m_toca
+L 0xB2DB m_quita
+L 0xB2DE m_nada_1
+L 0xB2E1 m_nada_2
+L 0xB2E4 m_prepara_ya
+L 0xB307 m_calla_ya
+L 0xB31D m_carga_ya
+L 0xB342 m_lee_fichero
+L 0xB3EF m_toca_ya
+L 0xB407 m_quita_ya
+L 0xB418 m_cuadro
+L 0xB436 m_gancho
+L 0xB43B m_empieza
+L 0xB492 m_canal_a_cero
+L 0xB4BC m_paso
+L 0xB4E7 m_paso_de_canal
+L 0xB61D m_calla_canal
+L 0xB624 m_pon_nota
+L 0xB649 m_escribe_psg
+L 0xB655 m_lee_psg
+L 0xB661 m_llama_bios
+L 0xB66D m_nada_1_ya
+L 0xB66E m_nada_2_ya
+L 0xB740 proteccion Por aqui empieza de verdad el programa: el JP de 0x0116 viene aqui. Si el disco es bueno, escribe 0xCD (CALL) en 0x9ADB; si no, 0xC3 (JP), y el programa se va al limbo
+L 0xB755 busca_la_clave Dos intentos
+L 0xB763 mira_el_sector El ultimo del disco, el 1.439: 16 letras de clave y 496 bytes 0xF7
+L 0xB78B lee_sector Con la funcion 0x2F de MSX-DOS, que lee sectores sin pasar por los ficheros
+L 0x9DE8 al_salir_ejecuta

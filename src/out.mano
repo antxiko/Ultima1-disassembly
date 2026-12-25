@@ -1,0 +1,381 @@
+# OUT.COM: el mundo exterior.
+L 0xBEE2 memmove BC bytes de DE a HL, aunque se pisen
+L 0xBF82 pila_10
+L 0xBF9A saca_de_pila La palabra que esta tan honda en la pila como dicen los dos bytes de detras de la llamada
+D 0x014A 0x347A mapa El mapa del mundo, de MAP.BIN: 156 filas de 84 bytes, dos casillas por byte (la de la izquierda, en los cuatro bits altos)
+D 0x347A 0x3525 vista Lo que hay en las 19 columnas de 9 casillas de la ventana
+D 0x3525 0x3535 nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x3535 0x3537 raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x3537 0x3539 oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x3539 0x353B sexo 0 hombre, 1 mujer
+D 0x353B 0x353D vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x353D 0x353F fuerza
+D 0x353F 0x3541 agilidad
+D 0x3541 0x3543 aguante
+D 0x3543 0x3545 carisma
+D 0x3545 0x3547 sabiduria
+D 0x3547 0x3549 inteligencia
+D 0x3549 0x354B dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x354B 0x354D experiencia
+D 0x354D 0x354F comida
+D 0x354F 0x3551 arma La que se lleva en la mano, de 0 a 15
+D 0x3551 0x3553 hechizo El que esta preparado, de 0 a 10
+D 0x3553 0x3555 armadura La que se lleva puesta, de 0 a 5
+D 0x3555 0x3557 transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x3557 0x3559 semilla La del azar, que nace al crear el personaje
+D 0x3559 0x355B x Columna del mapa, de 0 a 167
+D 0x355B 0x355D y Fila del mapa, de 0 a 155
+D 0x355D 0x355F con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x355F 0x3571 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x3571 0x3579 gemas Roja, verde, azul y blanca
+D 0x3579 0x3585 armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x3585 0x35A5 armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x35A5 0x35BB hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x35BB 0x35CB transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x35CB 0x35CD naves_derribadas
+D 0x35CD 0x35CF ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x35CF 0x35D1 cuantos_guardados
+D 0x35D1 0x35D3 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x35D3 0x35D9 pasos_guardados_alto
+D 0x35D9 0x3859 cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x3859 0x385B arg_ficha argv[1]: el numero del personaje, de 1 a 4
+D 0x385B 0x385D arg_origen argv[2]: de que programa se viene: O, T, D, S o M
+D 0x385D 0x385F pasos_de_hambre
+D 0x385F 0x3861 monstruos Cuantos hay en el mapa
+D 0x3861 0x3863 vehiculos Cuantos hay aparcados
+D 0x3869 0x386B sitio 0 mundo exterior, 1 pueblo, 2 castillo, 3 mazmorra
+D 0x386B 0x386D sitio_de_antes
+D 0x3871 0x3873 es_lord_british 1 en el castillo de Lord British (el sitio 33): suena su tema al hablarle, y al rey no se le puede hacer dano
+D 0x3875 0x3877 ultima_cosa La ultima ficha ocupada de cosas
+D 0x3877 0x3879 pasos Los turnos jugados
+D 0x3879 0x387B comprados Cuantos transportes se han comprado en el pueblo y hay que dejar fuera
+D 0x387B 0x38A1 lista_comprados
+D 0x38A1 0x38A3 bufer_musica
+D 0x38A9 0x38AB estado_en_pantalla
+D 0x38B5 0x38B7 tecla_de_antes
+D 0x38B7 0x38B9 tecla_de_antes_2
+D 0x38C7 0x38C9 regalo_de_la_princesa 1 cuando una princesa ha dado la maquina del tiempo: OUT.COM la pone en un bosque del noroeste del continente
+L 0x38C9 pide_disco_del_juego
+L 0x3976 pide_disco_de_personajes
+L 0x3A23 suena El ruido HL, si no estan quitados
+L 0x3A33 orden_ruido N: quita y pone los ruidos y la musica
+L 0x3A91 orden_pasar Espacio
+L 0x3AA5 orden_desconocida
+L 0x3AB8 mira_argumentos El segundo dice de donde se viene; si es O, se recupera tambien el estado de la partida en marcha
+L 0x3ADE anda
+L 0x3B78 pasa_un_turno Monstruos nuevos, hambre, el reloj, y los monstruos se mueven o atacan
+L 0x3B9C principal
+L 0x3F79 orden_atacar
+L 0x3FD9 orden_subir B: monta en el transporte que hay debajo
+L 0x411E orden_hechizo C: lanza el que este preparado
+L 0x41C8 orden_soltar
+L 0x41D9 orden_entrar
+L 0x4387 orden_disparar F: solo en la fragata y en el aeromovil
+L 0x43F7 orden_coger
+L 0x4407 orden_saltar_al_espacio H: aqui no sirve
+L 0x442A orden_mirar I: dice donde se esta
+L 0x44CD orden_subir_bajar
+L 0x44E3 orden_abrir
+L 0x44F4 orden_guardar
+L 0x4504 orden_robar
+L 0x4515 orden_hablar
+L 0x452F orden_vista
+L 0x4545 orden_forzar
+L 0x4556 orden_bajar X: deja el transporte, solo si hay tierra a dos casillas
+L 0x463B anima_vista Repinta la ventana: el agua, los pueblos, las banderas y los monstruos cambian de dibujo
+L 0x47D6 sitio_al_azar Una casilla de hierba o bosque a menos de once del sitio de la muerte, en el mismo continente
+L 0x48A4 muere_y_vuelve Un milagro: vida y comida a 99, y se pierden el arma en la mano, el transporte y todas las armas
+L 0x4A08 anade_cosa Pone una ficha en la lista: casilla, terreno, x, y, vida
+L 0x4A89 busca_cosa La ficha de cosas que esta en (HL, DE), desde la BC; -1 si no hay
+L 0x4AED quita_cosa
+L 0x4B33 cuenta_monstruos
+L 0x4B6B cuenta_vehiculos
+L 0x4BB0 casilla Que hay en (HL, DE): una cosa, o el terreno
+L 0x4BE0 da_la_vuelta_x De columna de la ventana a columna del mapa, que es redondo
+L 0x4C0D da_la_vuelta_y
+L 0x4C37 dentro_de_la_vista
+L 0x4C6B lee_vista Llena la ventana y la pinta
+L 0x4CD9 al_norte
+L 0x4CF3 al_sur
+L 0x4D0F al_este Al salir por el borde derecho se pasa a la otra mitad del mapa
+L 0x4D4E al_oeste
+L 0x4DEB x_lejos_del_borde
+L 0x4E23 y_lejos_del_borde
+L 0x4E6F nace_monstruo
+L 0x500F puede_moverse Si el monstruo HL puede dar ese paso
+L 0x512B a_tiro La distancia, si el monstruo HL alcanza al jugador; 0 si no
+L 0x5191 ataca_monstruo
+L 0x5482 mueve_monstruo
+L 0x54EA acercate_y
+L 0x5563 acercate_x
+L 0x55D9 persigue Al azar, primero en vertical o primero en horizontal
+L 0x5639 turno_de_los_monstruos
+L 0x579B olvida_continente Borra los monstruos del continente HL
+L 0x5841 pasa_a_otro_programa Musica fuera, estado a la VRAM y execl
+L 0x586E entra_en_castillo
+L 0x58A7 entra_en_pueblo
+L 0x58D6 entra_en_mazmorra
+L 0x5900 deja_maquina_del_tiempo En un bosque al azar del noroeste del continente, columnas 12 a 21 y filas 11 a 15 de su cuarto
+L 0x59E4 deja_transporte Uno comprado, en la primera casilla de su clase que haya alrededor
+L 0x5AEF deja_comprados
+L 0x5B3B viaja_a Al espacio o a la guarida de Mondain
+L 0x5B8B graba_y_dice
+L 0x5BB8 golpea El tiro o el golpe: direccion en A, alcance, dano y punteria
+L 0x5EC5 ataca_en_direccion
+L 0x5F3B pide_direccion_y_ataca
+L 0x5FAF hechizo_de_ataque
+L 0x60CC reza
+L 0x62A4 no_se_puede_pasar
+L 0x62C4 paso_libre
+L 0x642C hambre Cada tantos pasos, segun el transporte, una racion
+L 0x6458 texto_del_monumento
+L 0x6729 monumento Lo que da cada uno
+L 0x6904 espera_un_rato
+L 0x6924 marco_del_letrero
+L 0x6965 letrero_vacio
+L 0x6980 letrero_texto
+L 0x698D nombre_del_monstruo
+L 0x69AE cobra_botin HL peniques, dichos en oro, plata y cobre
+L 0x6B09 cumple_mision_de_monumento
+L 0x6B62 dano_del_hechizo
+L 0x6BBE apunta_trozo
+L 0x6BE0 recupera_trozo
+L 0x6C02 guarda_estado La ficha, las cosas y las variables de la partida, a la VRAM, para el programa siguiente
+L 0x6D16 recupera_estado
+L 0x6E38 lee_fichero
+L 0x6E7C recupera_ficha
+L 0x6EAA guarda_ficha_en_vram
+L 0x6ED8 graba_partida En PLAYERn.U1, y crea el fichero WHITEPEN en el disco del juego para saber si es el que toca
+L 0x6FC1 espera_tecla
+L 0x6FE0 dice Una linea de los mensajes, que se desplazan
+L 0x6FF6 es_vocal
+L 0x701A nivel La experiencia entre mil, mas uno
+L 0x7025 continente 0 a 3: el cuarto del mapa en que cae (HL, DE)
+L 0x705B lee_orden
+L 0x707A espera_orden_un_rato
+L 0x709B marco_de_preparar
+L 0x70DD vuelve_al_marco
+L 0x7110 elige_de_la_lista
+L 0x723C prepara_arma
+L 0x7267 prepara_armadura
+L 0x7292 prepara_hechizo
+L 0x72BD orden_preparar
+L 0x7331 pinta_vida
+L 0x7386 pinta_comida
+L 0x73DB pinta_experiencia
+L 0x7410 pinta_dinero
+L 0x7445 pinta_marcador
+L 0x8442 largo_del_texto
+L 0x8459 puntos_de_relleno
+L 0x846C pagina_siguiente
+L 0x84AB lista_de_cosas
+L 0x855D orden_estado Z: la ficha del personaje y todo lo que lleva
+L 0x8837 espera_espacio
+L 0x8896 barra_de_abajo
+L 0x88D9 barra_de_arriba
+L 0x8910 carga_dibujos Un fichero de dibujos, a la VRAM, desde la direccion DE
+L 0x8999 vram_pon_byte
+L 0x89BB copia_a_vram
+L 0x89D0 copia_de_vram
+L 0x89E6 vram_direccion
+L 0x8A03 pinta_casilla El dibujo HL en la columna DE y la fila BC de la ventana; los de encima, con el terreno debajo
+L 0x8A7A copia_dibujo
+L 0x8AA0 donde_se_pinta
+L 0x8AEC mueve_el_agua
+L 0x8B0F pinta_calavera
+L 0x8B18 sube_mensajes
+L 0x8B4B pon_numero HL con E cifras; C es lo que se pone en vez de los ceros de delante, y el color va en la pila
+L 0x8BBC pon_texto_vuelto El texto HL con hiragana y katakana cambiados
+L 0x8BF7 pon_texto El texto HL, del color DE, donde este el cursor
+L 0x8C19 pon_letra
+L 0x8C32 pon_letra_quieta
+L 0x8C47 dibuja_letra Lee sus 16 bytes de la VRAM 0x1D400 y la pinta punto a punto
+L 0x8CC6 elige_color
+L 0x8CCB atras
+L 0x8CD1 situa El cursor en la columna HL y el renglon DE
+L 0x8D80 adorno_izquierdo
+L 0x8D87 adorno_derecho
+L 0x8D8C pon_adorno
+L 0x8DB6 linea De (HL, DE) a (BC, pila), del color de la pila
+L 0x8DDA linea_calcula
+L 0x8E63 linea_desde_la_ultima
+L 0x8E87 rellena El rectangulo de (HL, DE) a (BC, pila), del color de la pila
+L 0x8F1F punto
+L 0x8F67 punto_encima
+L 0x8F7A lee_punto
+L 0x8FB8 espera_vdp
+L 0x8FD0 vdp_estado_bis
+L 0x8FEE orden_vdp Los 15 registros de una orden de copiar, desde HL
+L 0x9014 lee_rectangulo
+L 0x905F pon_rectangulo
+L 0x9099 vdp_estado
+L 0x90AF vdp_libre
+L 0x90BB vdp_paleta_0
+L 0x90CB nada
+L 0x90CC espera_cuadros
+L 0x90EE vacia_teclado
+L 0x90FC lee_tecla Una tecla, o 0: 1 derecha, 2 izquierda, 3 arriba, 4 abajo. Pinta el cursor
+L 0x915B terreno La casilla del mapa en (HL, DE): los codigos del 5 en adelante se corren uno, y los del 7, dos
+L 0x923E que_sitio_hay El numero del 1 al 84 del pueblo, castillo, monumento o mazmorra que hay en (HL, DE); 0 si no hay
+L 0x926E azar Un numero de HL a DE, los dos incluidos; DE no pasa de 255
+L 0x92A3 numero_del_reloj
+L 0x92C6 siembra
+L 0x92CE ruido El numero HL de los diez que salen por el altavoz de las teclas
+L 0x92E3 ruido_fin
+L 0x93D3 altavoz El bit 7 del registro C del PPI: el chasquido de las teclas
+L 0x93E0 espera HL vueltas de 2.000
+L 0x93FD empieza_musica HL: donde se carga
+L 0x9418 acaba_musica
+L 0x9429 musica La melodia A; 0 la para, 254 la quita y la pone, 255 no hace nada
+L 0x9492 m_prepara
+L 0x9495 m_calla
+L 0x9498 m_carga
+L 0x949B m_toca
+L 0x949E m_quita
+D 0x3863 0x3865 hay_mar_cerca Casillas de mar alrededor del pueblo: sin ellas no se venden barcos
+D 0x3865 0x3867 hay_hierba_cerca
+D 0x3867 0x3869 hay_bosque_cerca
+D 0x386D 0x386F puerta_abierta De TOWN.COM; aqui solo se guarda y se recupera
+D 0x386F 0x3871 lleva_llave De TOWN.COM
+D 0x3873 0x3875 regalos_del_rey De TOWN.COM
+D 0x38A3 0x38A5 px De TOWN.COM
+D 0x38A5 0x38A7 py De TOWN.COM
+D 0x38A7 0x38A9 plano El plano en que se entra: 0 y 1, castillos; de 2 a 9, pueblos
+D 0x38AB 0x38AD alarma De TOWN.COM; al entrar vuelve a cero
+D 0x38AD 0x38AF cervezas De TOWN.COM; al entrar vuelve a cero
+D 0x38AF 0x38B1 princesa De 0 a 7: el castillo en que se entra
+D 0x38B1 0x38B3 rey De 1 a 8
+D 0x38B3 0x38B5 celda_buena De TOWN.COM
+L 0x94A1 m_nada_1
+L 0x94A4 m_nada_2
+L 0x94A7 m_prepara_ya Los registros del PSG, y el gancho del cuadro (H.TIMI) a m_cuadro
+L 0x94CA m_calla_ya
+L 0x94E0 m_carga_ya La melodia A: su nombre, de la tabla, y lee el fichero
+L 0x94FF m_lee_fichero
+L 0x95AC m_toca_ya
+L 0x95C3 m_quita_ya Devuelve el gancho a como estaba
+L 0x95D4 m_cuadro A cada cuadro: un paso de cada canal, y al acabar los tres vuelve a empezar
+L 0x95F3 m_gancho Los cinco bytes que van al gancho: RST 0x30, ranura, direccion y RET
+L 0x95F8 m_empieza Salta los 256 bytes de cabecera y busca las tres pistas, separadas por 0xFE
+L 0x964F m_canal_a_cero
+L 0x9679 m_paso
+L 0x96A4 m_paso_de_canal
+L 0x971A m_nota
+L 0x9783 m_articulacion
+L 0x9792 m_ignora
+L 0x9798 m_abre_repeticion
+L 0x97AC m_cierra_repeticion
+L 0x97D8 m_calla_canal
+L 0x97DF m_pon_nota
+L 0x9804 m_escribe_psg
+L 0x9810 m_lee_psg
+L 0x981C m_llama_bios
+L 0x9828 m_nada_1_ya
+L 0x9829 m_nada_2_ya
+L 0x9E96 aborta
+L 0xBB90 rsvstk
+D 0x92EB 0x92FF ruidos Las diez rutinas de ruido
+F 0x92EB w5
+L 0x4CF0 paso_al_norte
+L 0x4D0C paso_al_sur
+L 0x4D4B paso_al_este
+L 0x4D88 paso_al_oeste
+L 0x0100 arranque
+L 0xBBC3 bdos La funcion A de MSX-DOS
+L 0xBCBA max
+L 0xBCC1 min
+L 0xBE6A largo_suma
+L 0xBF29 valor_absoluto
+D 0x74B1 0x74D1 alcance_de_armas A cuantas casillas llega cada arma; 0, con esa no se ataca
+F 0x74B1 w8
+D 0x74D1 0x74F1 nombres_de_armas 
+F 0x74D1 w8
+D 0x755C 0x7564 nombres_de_razas 
+F 0x755C w8
+D 0x757A 0x7582 nombres_de_oficios 
+F 0x757A w8
+D 0x7598 0x75A6 nombres_de_atributos 
+F 0x7598 w8
+D 0x75CF 0x75E5 nombres_de_hechizos 
+F 0x75CF w8
+D 0x763C 0x7648 nombres_de_armaduras 
+F 0x763C w8
+D 0x766C 0x767C nombres_de_transportes 
+F 0x766C w8
+D 0x76A4 0x76AC nombres_de_gemas 
+F 0x76A4 w8
+D 0x76CA 0x76D2 ficheros_de_personajes 
+F 0x76CA w8
+D 0x76FE 0x771C nombres_de_monstruos De los quince que andan por el mundo
+F 0x76FE w8
+D 0x779A 0x77B0 palabras_de_hechizos Lo que se dice al lanzar cada uno
+F 0x779A w8
+D 0x7830 0x78DA nombres_de_sitios Los 84 pueblos, castillos, monumentos y mazmorras, contando desde el 1
+F 0x7830 w8
+D 0x7C8E 0x7C96 nombres_de_continentes 
+F 0x7C8E w8
+D 0x7CC7 0x7CD7 nombres_de_princesas 
+F 0x7CC7 w8
+D 0x7D27 0x81D7 gente_de_los_planos Los quince habitantes de cada uno de los diez planos: dibujo, columna, fila y vida
+F 0x7D27 w4
+D 0x81D7 0x81E3 dano_y_botin El juego la lee con el numero del monstruo, de 0 a 14, y solo tiene seis datos: del septimo en adelante coge los de la tabla de detras
+F 0x81D7 w8
+D 0x81E3 0x8201 vida_de_monstruos La vida con que nacen, entre diez
+F 0x81E3 w8
+D 0x8201 0x8233 suelta_8201 Del 2 al 10, de tres en tres: ninguna instruccion la nombra
+F 0x8201 w8
+D 0x8233 0x8243 alcanzan_al_jugador De cada cien veces, cuantas se mueve un monstruo, segun el transporte del jugador
+F 0x8233 w8
+D 0x8243 0x8253 pasos_por_racion Cuantos turnos dura una racion de mas, segun el transporte
+F 0x8243 w8
+D 0x8253 0x8263 premio_del_monumento Que atributo sube cada monumento; 0, ninguno; 6, inteligencia
+F 0x8253 w8
+D 0x8263 0x8271 mensajes_de_paso 
+F 0x8263 w8
+D 0x82D8 0x82E2 nombres_de_rumbos 
+F 0x82D8 w8
+D 0x82F9 0x8305 perspectiva_x Donde caen las esquinas del pasillo, a cada distancia
+F 0x82F9 w8
+D 0x8305 0x8311 perspectiva_y 
+F 0x8305 w8
+D 0x8311 0x8331 secretas_a Las dieciseis casillas donde pueden ir las paredes con puerta secreta o los campos de fuerza
+F 0x8311 w8
+D 0x8331 0x8351 secretas_b 
+F 0x8331 w8
+D 0x8351 0x8383 nombres_de_mazmorra Los veinticinco de las mazmorras
+F 0x8351 w8
+D 0x38B9 0x38BB puntero_aviso Al texto de "aqui no se puede dejar"
+D 0x4E5B 0x4E6F nace_segun_experiencia De cada 255 turnos, en cuantos nace un monstruo; se busca con la experiencia entre 1.000
+F 0x4E5B w10
+L 0x93AF ruido_0 Cuando: no se puede pasar, o choque
+L 0x92FF ruido_1 Cuando: orden que no vale
+L 0x935D ruido_2 Cuando: golpe
+L 0x9304 ruido_3 Cuando: ataca el enemigo
+L 0x937B ruido_4 Cuando: un paso
+L 0x93C5 ruido_5 Cuando: sale un hechizo
+L 0x9340 ruido_6 Cuando: no sale el hechizo
+L 0x93CC ruido_7 Cuando: golpe o tiro del jugador
+L 0x9391 ruido_8 Cuando: disparo en el espacio
+L 0x9328 ruido_9 Cuando: el motor de la nave
+L 0xBEA9 largo_comparado
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x48A4 En el mundo no se acaba la partida: con la vida o la comida a cero se vuelve a nacer con 99 y 99.
+B 0x48A4 Se pierden el dinero, el transporte en que se iba y todas las armas, y hay que volver a ponerse armadura y hechizo.
+B 0x48A4 La vuelta es en un sitio al azar a diez casillas como mucho de cada lado, en llano o bosque del mismo continente.
+B 0x4E6F Uno por turno como mucho, y solo si azar(1,255) queda por debajo de 35 + 20 por cada mil puntos de experiencia.
+B 0x4E6F De los quince, los cuatro primeros salen en el mar, los cinco siguientes en el bosque y los seis ultimos en el llano.
+B 0x4E6F Nace de 10 a 15 columnas y de 5 a 15 filas mas alla: fuera de la vista. Su vida: 10 por la de la tabla, mas el nivel, mas 1.
+B 0x5BB8 El golpe avanza casilla a casilla hasta el alcance del arma; una montana lo para. Acierta si azar(1,100) no pasa de la punteria.
+B 0x5BB8 El premio: azar(1, 4 x tabla) + 10 peniques y azar(2, 5 x tabla) de experiencia.
+B 0x5BB8 OJO: la tabla (0x81D7) solo tiene seis datos y se lee con indices de 0 a 14: los nueve ultimos monstruos leen la tabla de vida.
+B 0x5191 Acierta si azar(1,255) < 200 - aguante/2 - 8 x armadura. Quita azar(1, 2 x tabla + 1).
+B 0x5EC5 Con el arma: azar(2, fuerza + 8 x arma), punteria agilidad + 50. Con los canones o el laser: azar(1, 10 x transporte) + 30, a tres casillas, con 80.
+B 0x5FAF Magic Missile quita lo que diga dano_del_hechizo, y Kill 9.999. A quien no es clerigo le falla si azar(1,100) >= sabiduria + 50.
+B 0x6B62 azar(1, inteligencia), por 2 con la varita (9), por 1,5 con el amuleto (8) y por 3 con el baston (10) o el triangulo (11).
+B 0x642C Cada cuantos turnos se come una racion, segun el transporte: a pie 2, caballo 3, carro 3, balsa 4, fragata 5, aeromovil 6, lanzadera 11.
+B 0x6729 Dos seguidas al mismo no dan nada. Los que suben un atributo dan (valor + 8)/10, hasta 99; el 43, la primera arma que no se tenga.
+B 0x6729 Visitarlos es tambien lo que piden los cuatro reyes impares.
+B 0x60CC Si la vida o la comida estan por debajo de 15 las sube a 15. Si no, una de cada cuatro veces quita de en medio un monstruo a tiro.
+B 0x5900 Tras el regalo de la princesa. Prueba al azar en el continente del noroeste hasta dar con un bosque de las columnas 12 a 21 y las filas 11 a 15 del cuarto.
+B 0x701A Experiencia / 1.000 + 1: el nivel es solo eso.

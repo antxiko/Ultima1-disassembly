@@ -1,0 +1,31 @@
+0x0100   # el arranque: MSX-DOS carga el fichero aqui y salta
+!skip 0xB287 2   # saca_de_pila: detras de cada llamada va, en linea, la distancia en la pila
+!tabla 0x8AD3 10   # los diez ruidos del altavoz: jp (hl) con el numero de HL
+0x0127   # rutina sin ninguna llamada en este programa
+0x013E   # rutina sin ninguna llamada en este programa
+0x296E   # rutina sin ninguna llamada en este programa
+0x6864   # rutina sin ninguna llamada en este programa
+0x6893   # rutina sin ninguna llamada en este programa
+0x6CB3   # rutina sin ninguna llamada en este programa
+0x8188   # rutina sin ninguna llamada en este programa
+0x87F4   # rutina sin ninguna llamada en este programa
+0x8807   # rutina sin ninguna llamada en este programa
+0x890F   # rutina sin ninguna llamada en este programa
+0x89B6   # rutina sin ninguna llamada en este programa
+0x89C6   # rutina sin ninguna llamada en este programa
+0x89C7   # rutina sin ninguna llamada en este programa
+0x8C89   # rutina sin ninguna llamada en este programa
+0x8C8C   # rutina sin ninguna llamada en este programa
+0x8DBC   # rutina sin ninguna llamada en este programa
+0x8DDB   # rutina sin ninguna llamada en este programa
+0x967E   # rutina sin ninguna llamada en este programa
+0x9684   # rutina sin ninguna llamada en este programa
+0x9898   # rutina sin ninguna llamada en este programa
+0xAAD8   # rutina sin ninguna llamada en este programa
+0xAAED   # rutina sin ninguna llamada en este programa
+0xAB27   # rutina sin ninguna llamada en este programa
+0xAE9A   # rutina sin ninguna llamada en este programa
+0xAE9E   # rutina sin ninguna llamada en este programa
+0xAEDD   # rutina sin ninguna llamada en este programa
+0xAF79   # rutina sin ninguna llamada en este programa
+0xB101   # rutina sin ninguna llamada en este programa

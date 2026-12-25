@@ -1,0 +1,303 @@
+# TOWN.COM
+D 0x014A 0x015A nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x015A 0x015C raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x015C 0x015E oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x015E 0x0160 sexo 0 hombre, 1 mujer
+D 0x0160 0x0162 vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x0162 0x0164 fuerza 
+D 0x0164 0x0166 agilidad 
+D 0x0166 0x0168 aguante 
+D 0x0168 0x016A carisma 
+D 0x016A 0x016C sabiduria 
+D 0x016C 0x016E inteligencia 
+D 0x016E 0x0170 dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x0170 0x0172 experiencia 
+D 0x0172 0x0174 comida 
+D 0x0174 0x0176 arma La que se lleva en la mano, de 0 a 15
+D 0x0176 0x0178 hechizo El que esta preparado, de 0 a 10
+D 0x0178 0x017A armadura La que se lleva puesta, de 0 a 5
+D 0x017A 0x017C transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x017C 0x017E semilla La del azar, que nace al crear el personaje
+D 0x017E 0x0180 x Columna del mapa, de 0 a 167
+D 0x0180 0x0182 y Fila del mapa, de 0 a 155
+D 0x0182 0x0184 con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x0184 0x0196 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x0196 0x019E gemas Roja, verde, azul y blanca
+D 0x019E 0x01AA armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x01AA 0x01CA armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x01CA 0x01E0 hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x01E0 0x01F0 transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x01F0 0x01F2 naves_derribadas 
+D 0x01F2 0x01F4 ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x01F4 0x01F6 cuantos_guardados 
+D 0x01F6 0x01F8 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x01F8 0x01FE pasos_guardados_alto 
+D 0x01FE 0x047E cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x047E 0x0480 arg_ficha argv[1]: el numero del personaje, de 1 a 4
+D 0x0480 0x0482 arg_origen argv[2]: de que programa se viene: O, T, D, S o M
+D 0x0482 0x0484 pasos_de_hambre 
+D 0x0484 0x0486 monstruos Cuantos hay en el mapa
+D 0x048E 0x0490 sitio 0 mundo exterior, 1 pueblo, 2 castillo, 3 mazmorra
+D 0x0490 0x0492 sitio_de_antes 
+D 0x0496 0x0498 es_lord_british 1 en el castillo de Lord British (el sitio 33): suena su tema al hablarle, y al rey no se le puede hacer dano
+D 0x049A 0x049C ultima_cosa La ultima ficha ocupada de cosas
+D 0x049C 0x049E pasos Los turnos jugados
+D 0x049E 0x04A0 comprados Cuantos transportes se han comprado en el pueblo y hay que dejar fuera
+D 0x04A0 0x04C6 lista_comprados 
+D 0x04C6 0x04C8 bufer_musica 
+D 0x1FFE 0x2000 estado_en_pantalla 
+D 0x201C 0x201E regalo_de_la_princesa 1 cuando una princesa ha dado la maquina del tiempo: OUT.COM la pone en un bosque del noroeste del continente
+D 0x0486 0x0488 vehiculos Cuantos hay aparcados fuera
+D 0x0488 0x048A hay_mar_cerca Casillas de mar alrededor del pueblo: sin ellas no se venden barcos
+D 0x048A 0x048C hay_hierba_cerca
+D 0x048C 0x048E hay_bosque_cerca
+D 0x0492 0x0494 puerta_abierta Se ha abierto la celda de la princesa
+D 0x0494 0x0496 lleva_llave
+D 0x0498 0x049A regalos_del_rey Cuantas cosas deja coger el cuarto rey: nueve
+D 0x04C8 0x1F80 planos Los diez planos, de TCD.BIN: 684 bytes cada uno, 38 columnas de 18 casillas. El 0 y el 1 son castillos; del 2 al 9, pueblos
+D 0x1F80 0x1FF8 gente Los quince habitantes: dibujo, columna, fila y vida, ocho bytes cada uno; el dibujo -1 es un hueco
+F 0x1F80 w4
+D 0x1FF8 0x1FFA px La columna del jugador en el plano, de 0 a 37
+D 0x1FFA 0x1FFC py La fila, de 0 a 17
+D 0x1FFC 0x1FFE plano De 0 a 9
+D 0x2000 0x2002 alarma 1 si se ha robado y han visto al jugador, o se ha atacado a alguien
+D 0x2002 0x2004 cervezas
+D 0x2004 0x2006 princesa Cual de las ocho
+D 0x2006 0x2008 rey Del 1 al 8: dos por continente
+D 0x2008 0x200A celda_buena 60 o 61: la puerta que abre la llave de esta visita
+D 0x200A 0x200C tecla_de_antes
+D 0x200C 0x200E tecla_de_antes_2
+L 0x201E pide_disco_del_juego
+L 0x2178 suena El ruido HL, si no estan quitados
+L 0x2188 orden_ruido
+L 0x21E6 orden_pasar
+L 0x21FA orden_desconocida
+L 0x220D mira_argumentos El segundo dice por donde se entra: T, a un pueblo; C, a un castillo
+L 0x2238 orden_andar
+L 0x223B pasa_un_turno
+L 0x224C principal
+L 0x252E orden_atacar
+L 0x258D orden_subir
+L 0x259D orden_hechizo
+L 0x25BA orden_soltar
+L 0x263D orden_entrar
+L 0x264E orden_disparar
+L 0x2661 orden_coger En los castillos, si el rey lo ha permitido
+L 0x269B orden_saltar_al_espacio
+L 0x26BE orden_mirar
+L 0x2709 orden_subir_bajar
+L 0x2720 orden_abrir_cofre
+L 0x2731 orden_guardar
+L 0x2751 orden_robar
+L 0x27C7 orden_hablar T: con los tenderos o con el rey
+L 0x27FB orden_vista
+L 0x2811 orden_forzar U: abre la celda con la llave
+L 0x2856 orden_bajar
+L 0x2892 borra_letrero
+L 0x28A9 gracias_por_comprar
+L 0x28DF gracias_por_vender
+L 0x2916 falta_dinero
+L 0x2942 pista_de_la_taberna Las nueve cosas que cuenta el tabernero; la 0 es el engano de la moza
+L 0x2E39 hay_moza_en
+L 0x2E5C moza_al_lado
+L 0x2ED4 taberna Una cerveza, un penique. A partir de aguante/4 cervezas, con la moza al lado se pierde la mitad del dinero y un punto de sabiduria
+L 0x3080 precio_de_arma (255 - inteligencia) * n * n / 256 + 5
+L 0x30A7 precio_de_venta_de_arma (carisma + 40) * n * n / 256 + 1
+L 0x30C7 vende_armas
+L 0x3296 renglon_de_arma
+L 0x32FB armeria
+L 0x347A precio_de_armadura (200 - inteligencia) / 4 * n
+L 0x3496 precio_de_venta_de_armadura carisma / 4 * n
+L 0x34A9 vende_armaduras
+L 0x3669 renglon_de_armadura
+L 0x36CC tienda_de_armaduras
+L 0x37FD precio_de_hechizo (200 - sabiduria) / 32 * n
+L 0x3819 renglon_de_hechizo
+L 0x387D tienda_de_hechizos
+L 0x3A19 tienda_de_comida Diez raciones, 5 - inteligencia / 20 peniques
+L 0x3BE4 apunta_transporte
+L 0x3C0A precio_de_transporte (200 - inteligencia) / 5 * n * n
+L 0x3C2D renglon_de_transporte
+L 0x3C85 tienda_de_transportes
+L 0x3F44 habla_con_tendero
+L 0x410B encarga_mision
+L 0x42D9 mision_a_medias
+L 0x42F0 premio_de_fuerza (99 - fuerza) / 8 puntos, al menos uno
+L 0x4385 premio_de_gema
+L 0x45DA mision_cumplida
+L 0x4687 habla_con_rey
+L 0x4918 es_cifra
+L 0x4932 lee_numero Hasta cuatro cifras
+L 0x4A24 deja_dinero En los estanques de los castillos
+L 0x4B2B tira_dinero
+L 0x4C76 marco_de_soltar
+L 0x4CAD repinta
+L 0x4CB7 tira_arma
+L 0x4E32 tira_armadura
+L 0x4FB0 te_pillan 1 si ven robar: siempre si ya hay alarma, 37 de cada 255 veces para cualquiera, y 77 de cada 255 si no se es ladron
+L 0x501E roba_arma
+L 0x508C roba_comida
+L 0x50EE roba_armadura
+L 0x5152 abre_celda
+L 0x5226 quien_hay_en
+L 0x52A2 golpea
+L 0x55FB ataca_en_direccion
+L 0x56FC sin_permiso
+L 0x5737 coge_del_castillo
+L 0x5804 pon_a_la_gente La lista del plano, de los datos del programa
+L 0x5845 uno_al_azar -1, 0 o 1
+L 0x585E pinta_plano
+L 0x590B pinta_gente
+L 0x5969 persona_en El dibujo de quien esta en (HL, DE); 18 si es el jugador, -1 si no hay nadie
+L 0x5A29 que_hay_en Persona o casilla; -1 si se puede pasar, 63 fuera del plano
+L 0x5AB3 princesa_en
+L 0x5AD6 princesa_al_lado
+L 0x5B4E mueve_ladron El bardo de los pueblos y el bufon de los castillos: roban y cantan
+L 0x5D6B pasea
+L 0x5E0F da_un_paso
+L 0x5EE4 mueve_princesa Suelta, sigue al jugador
+L 0x600E persigue
+L 0x6143 ataca_guardia
+L 0x62C6 turno_de_la_gente
+L 0x63E8 rotulo_transportes El nombre de la tienda, segun el pueblo
+L 0x64F1 rotulo_armaduras
+L 0x6630 rotulo_armas
+L 0x67AB rotulo_hechizos
+L 0x6899 rotulo_comida
+L 0x69E6 rotulo_taberna
+L 0x6AFA rescate Lo que da la princesa al salir con ella
+L 0x6D38 anda Y sale al mundo exterior
+L 0x6E7A entra_en_castillo Se empieza en la puerta de la izquierda, y una de las dos celdas, al azar, es la que abre la llave
+L 0x6F1A entra_en_pueblo
+L 0x6F35 espera_un_rato
+L 0x6F55 marco_del_letrero
+L 0x6F96 letrero_vacio
+L 0x6FB1 letrero_texto
+L 0x6FC6 apunta_trozo
+L 0x6FE8 recupera_trozo
+L 0x700A guarda_estado
+L 0x711E recupera_estado
+L 0x7284 recupera_ficha
+L 0x72E0 graba_partida Copia de la de OUT.COM: aqui no la llama nadie
+L 0x8965 orden_estado Z: la ficha del personaje y todo lo que lleva
+L 0x8D78 pinta_casilla El dibujo HL, de 12 x 8 puntos, en la columna DE y la fila BC del plano
+L 0xC206 fin_biblioteca
+L 0x20CB pide_disco_de_personajes
+L 0x9371 nada
+L 0xA101 aborta
+L 0xBDFB rsvstk
+D 0x9556 0x956A ruidos Las diez rutinas de ruido
+F 0x9556 w5
+L 0x970C m_nada_1
+L 0x970F m_nada_2
+L 0x9531 siembra Nadie la llama en este programa
+L 0x0100 arranque
+L 0x7644 prepara_arma
+L 0x766F prepara_armadura
+L 0x769A prepara_hechizo
+L 0x9026 adorno_izquierdo
+L 0x96FD m_prepara
+L 0x9700 m_calla
+L 0x9703 m_carga
+L 0x9706 m_toca
+L 0x9709 m_quita
+L 0x985E m_gancho
+L 0x9A43 m_calla_canal
+L 0xBE2E bdos La funcion A de MSX-DOS
+L 0xBF25 max
+L 0xBF2C min
+L 0xC0D5 largo_suma
+L 0xC194 valor_absoluto
+D 0x78B9 0x78D9 alcance_de_armas A cuantas casillas llega cada arma; 0, con esa no se ataca
+F 0x78B9 w8
+D 0x78D9 0x78F9 nombres_de_armas 
+F 0x78D9 w8
+D 0x7964 0x796C nombres_de_razas 
+F 0x7964 w8
+D 0x7982 0x798A nombres_de_oficios 
+F 0x7982 w8
+D 0x79A0 0x79AE nombres_de_atributos 
+F 0x79A0 w8
+D 0x79D7 0x79ED nombres_de_hechizos 
+F 0x79D7 w8
+D 0x7A44 0x7A50 nombres_de_armaduras 
+F 0x7A44 w8
+D 0x7A74 0x7A84 nombres_de_transportes 
+F 0x7A74 w8
+D 0x7AAC 0x7AB4 nombres_de_gemas 
+F 0x7AAC w8
+D 0x7AD2 0x7ADA ficheros_de_personajes 
+F 0x7AD2 w8
+D 0x7B06 0x7B24 nombres_de_monstruos De los quince que andan por el mundo
+F 0x7B06 w8
+D 0x7BA2 0x7BB8 palabras_de_hechizos Lo que se dice al lanzar cada uno
+F 0x7BA2 w8
+D 0x7C38 0x7CE2 nombres_de_sitios Los 84 pueblos, castillos, monumentos y mazmorras, contando desde el 1
+F 0x7C38 w8
+D 0x8096 0x809E nombres_de_continentes 
+F 0x8096 w8
+D 0x80CF 0x80DF nombres_de_princesas 
+F 0x80CF w8
+D 0x812F 0x85DF gente_de_los_planos Los quince habitantes de cada uno de los diez planos: dibujo, columna, fila y vida
+F 0x812F w4
+D 0x85DF 0x85EB dano_y_botin El juego la lee con el numero del monstruo, de 0 a 14, y solo tiene seis datos: del septimo en adelante coge los de la tabla de detras
+F 0x85DF w8
+D 0x85EB 0x8609 vida_de_monstruos La vida con que nacen, entre diez
+F 0x85EB w8
+D 0x8609 0x863B suelta_8201 Del 2 al 10, de tres en tres: ninguna instruccion la nombra
+F 0x8609 w8
+D 0x863B 0x864B alcanzan_al_jugador De cada cien veces, cuantas se mueve un monstruo, segun el transporte del jugador
+F 0x863B w8
+D 0x864B 0x865B pasos_por_racion Cuantos turnos dura una racion de mas, segun el transporte
+F 0x864B w8
+D 0x865B 0x866B premio_del_monumento Que atributo sube cada monumento; 0, ninguno; 6, inteligencia
+F 0x865B w8
+D 0x866B 0x8679 mensajes_de_paso 
+F 0x866B w8
+D 0x86E0 0x86EA nombres_de_rumbos 
+F 0x86E0 w8
+D 0x8701 0x870D perspectiva_x Donde caen las esquinas del pasillo, a cada distancia
+F 0x8701 w8
+D 0x870D 0x8719 perspectiva_y 
+F 0x870D w8
+D 0x8719 0x8739 secretas_a Las dieciseis casillas donde pueden ir las paredes con puerta secreta o los campos de fuerza
+F 0x8719 w8
+D 0x8739 0x8759 secretas_b 
+F 0x8739 w8
+D 0x8759 0x878B nombres_de_mazmorra Los veinticinco de las mazmorras
+F 0x8759 w8
+D 0x200E 0x2010 puntero_aviso Al texto de "aqui no se puede dejar"; aqui no lo usa nadie
+L 0x961A ruido_0 Cuando: no se puede pasar, o choque
+L 0x956A ruido_1 Cuando: orden que no vale
+L 0x95C8 ruido_2 Cuando: golpe
+L 0x956F ruido_3 Cuando: ataca el enemigo
+L 0x95E6 ruido_4 Cuando: un paso
+L 0x9630 ruido_5 Cuando: sale un hechizo
+L 0x95AB ruido_6 Cuando: no sale el hechizo
+L 0x9637 ruido_7 Cuando: golpe o tiro del jugador
+L 0x95FC ruido_8 Cuando: disparo en el espacio
+L 0x9593 ruido_9 Cuando: el motor de la nave
+L 0xC114 largo_comparado
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x6E7A Se vuelve a cerrar la celda y se sortea que puerta abre la llave: 60 o 61.
+B 0x6E7A OJO: TOWN.COM no llama nunca a siembra, asi que azar empieza siempre igual y la buena es siempre la 60.
+B 0x4FB0 Con la alarma dada, siempre. Si no, azar(1,255) < 38 a todos, y hasta 77 a quien no es ladron.
+B 0x501E Una cualquiera de las quince, azar(1,15): el blaster sale tanto como la daga.
+B 0x50EE Una cualquiera de las cinco, azar(1,5).
+B 0x508C De 2 a 31 raciones.
+B 0x52A2 Pegar a cualquiera da la alarma. Un vencido da 1 de experiencia, y un guardia 15. El bufon lleva la llave.
+B 0x52A2 Al rey se le puede dar, pero al de Lord British no se le descuenta la vida.
+B 0x6143 Solo si esta pegado. Acierta si azar(1,255) >= 56 + 8 x armadura + aguante/2. Quita azar(2, vida/128 + 15).
+B 0x6AFA 500 de dinero, de vida y de experiencia. Con 20 naves derribadas y 7.000 de experiencia, ademas, la maquina del tiempo.
+B 0x5AD6 Mira las casillas de alrededor. OJO: la de la izquierda se mira dos veces y la de arriba a la derecha ninguna.
+B 0x4385 Los cuatro reyes pares: roja, verde, azul y blanca, una por continente. El de la blanca deja coger ademas nueve cosas de su almacen.
+B 0x42F0 Los cuatro reyes impares: (99 - fuerza)/8, uno al menos.
+B 0x2ED4 Un penique la cerveza. Tres de cada diez veces (azar(1,255) < 75) cuentan una pista.
+B 0x2ED4 Con mas de aguante/4 cervezas y la moza al lado se pierden la mitad del dinero y un punto de sabiduria.
+B 0x4687 A, curarse: vida = 1,5 x lo que se pague. B, una mision. Con la alarma dada no atiende.
+B 0x3A19 Diez raciones por 5 - inteligencia/20 peniques.
+B 0x3080 (255 - inteligencia) x n x n / 256 + 5.
+B 0x347A (200 - inteligencia)/4 x n.
+B 0x37FD (200 - sabiduria)/32 x n.
+B 0x3C0A (200 - inteligencia)/5 x n x n.

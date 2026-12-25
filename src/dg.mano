@@ -1,0 +1,274 @@
+# DG.COM
+D 0x014A 0x015A nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x015A 0x015C raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x015C 0x015E oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x015E 0x0160 sexo 0 hombre, 1 mujer
+D 0x0160 0x0162 vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x0162 0x0164 fuerza 
+D 0x0164 0x0166 agilidad 
+D 0x0166 0x0168 aguante 
+D 0x0168 0x016A carisma 
+D 0x016A 0x016C sabiduria 
+D 0x016C 0x016E inteligencia 
+D 0x016E 0x0170 dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x0170 0x0172 experiencia 
+D 0x0172 0x0174 comida 
+D 0x0174 0x0176 arma La que se lleva en la mano, de 0 a 15
+D 0x0176 0x0178 hechizo El que esta preparado, de 0 a 10
+D 0x0178 0x017A armadura La que se lleva puesta, de 0 a 5
+D 0x017A 0x017C transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x017C 0x017E semilla La del azar, que nace al crear el personaje
+D 0x017E 0x0180 x Columna del mapa, de 0 a 167
+D 0x0180 0x0182 y Fila del mapa, de 0 a 155
+D 0x0182 0x0184 con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x0184 0x0196 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x0196 0x019E gemas Roja, verde, azul y blanca
+D 0x019E 0x01AA armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x01AA 0x01CA armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x01CA 0x01E0 hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x01E0 0x01F0 transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x01F0 0x01F2 naves_derribadas 
+D 0x01F2 0x01F4 ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x01F4 0x01F6 cuantos_guardados 
+D 0x01F6 0x01F8 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x01F8 0x01FE pasos_guardados_alto 
+D 0x01FE 0x047E cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x047E 0x0480 arg_ficha argv[1]: el numero del personaje, de 1 a 4
+D 0x0480 0x0482 arg_origen argv[2]: de que programa se viene: O, T, D, S o M
+D 0x0482 0x0484 pasos_de_hambre 
+D 0x0484 0x0486 monstruos Cuantos hay en el mapa
+D 0x0486 0x0488 vehiculos Cuantos hay aparcados
+D 0x048E 0x0490 sitio 0 mundo exterior, 1 pueblo, 2 castillo, 3 mazmorra
+D 0x0490 0x0492 sitio_de_antes 
+D 0x0496 0x0498 es_lord_british 1 en el castillo de Lord British (el sitio 33): suena su tema al hablarle, y al rey no se le puede hacer dano
+D 0x049A 0x049C ultima_cosa La ultima ficha ocupada de cosas
+D 0x049C 0x049E pasos Los turnos jugados
+D 0x049E 0x04A0 comprados Cuantos transportes se han comprado en el pueblo y hay que dejar fuera
+D 0x04A0 0x04C6 lista_comprados 
+D 0x04C6 0x04C8 bufer_musica 
+D 0x04EC 0x04EE regalo_de_la_princesa 1 cuando una princesa ha dado la maquina del tiempo: OUT.COM la pone en un bosque del noroeste del continente
+D 0x04C8 0x04CA px Columna en el laberinto, de 0 a 10
+D 0x04CA 0x04CC py Fila, de 0 a 10
+D 0x04CE 0x04D0 estado_en_pantalla
+D 0x04DA 0x04DC nivel_mazmorra De 1 a 10; al llegar a 0 se sale
+D 0x04DC 0x04DE rumbo 3 norte, 4 sur, 2 este, 1 oeste
+D 0x04DE 0x04E0 vida_ganada Lo que se recibira al salir, por los monstruos vencidos
+D 0x04E0 0x08A8 laberinto El piso: 11 x 11 casillas de ocho bytes, por columnas. Los cuatro datos: que hay (0 pasillo, 1 pared, 2 pared con puerta secreta, 3 puerta, 6 escalera de bajar, 7 de subir, 8 campo de fuerza), monstruo (-1, ninguno), cosa (4 cofre, 5 ataud) y vida del monstruo
+F 0x04E0 w4
+D 0x08A8 0x08AD ya_nacidos Cuales de los cinco monstruos del piso han salido
+D 0x28AD 0x28AF tecla_de_antes
+D 0x28AF 0x28B1 tecla_de_antes_2
+D 0x28BF 0x28C1 regalo_de_la_princesa 1 cuando una princesa ha dado la maquina del tiempo: OUT.COM la pone en un bosque del noroeste del continente
+L 0x28C1 pide_disco_del_juego
+L 0x2A9D orden_desconocida
+L 0x2AB0 mira_argumentos
+L 0x2ACD orden_andar
+L 0x2AD0 pasa_un_turno
+L 0x2AE4 principal
+L 0x2DBA orden_atacar
+L 0x2DFB orden_subir
+L 0x2E0B orden_hechizo
+L 0x2E82 orden_soltar
+L 0x2E9D orden_entrar
+L 0x2EB8 orden_disparar
+L 0x2ECB orden_coger
+L 0x2EDB orden_saltar_al_espacio
+L 0x2F13 orden_escalera K: sube o baja; con mirada al este o al oeste no deja
+L 0x2FA9 orden_abrir_ataud O: el ataud que se pisa. 153 de cada 255 veces hay botin; si no, sale un monstruo delante
+L 0x30DB orden_guardar
+L 0x30FB orden_robar
+L 0x310C orden_hablar
+L 0x3126 orden_vista
+L 0x313C orden_abrir_cofre U: si agilidad no llega a un numero de 1 a 75, salta la trampa, menos a los ladrones
+L 0x3155 orden_bajar
+L 0x3202 pared_izquierda
+L 0x32A8 pared_derecha
+L 0x3358 pared_de_frente
+L 0x3458 hueco_izquierdo
+L 0x34FE hueco_derecho
+L 0x35AE escalera_a
+L 0x35D3 escalera_b
+L 0x35F8 escalera_c
+L 0x361D escalera_d
+L 0x3642 campo_de_fuerza
+L 0x373B puerta_izquierda
+L 0x38E0 puerta_derecha
+L 0x3A99 puerta_de_frente
+L 0x3BB4 esquina_izquierda
+L 0x3C0D esquina_derecha
+L 0x3C6B monstruo_a_la_vista
+L 0x3C9D ataud_a_la_vista
+L 0x3CBC cofre_a_la_vista
+L 0x3CD9 dice_monstruo El 11, que se ve como un cofre, se delata aqui: es un mimico
+L 0x3D04 delante_x
+L 0x3D25 delante_y
+L 0x3D47 pinta_rumbo
+L 0x3DD0 pinta_monstruo
+L 0x3E61 pinta_casilla_del_fondo
+L 0x3FAF lado_derecho
+L 0x3FC6 lado_izquierdo
+L 0x3FDD no_se_puede_pasar
+L 0x408A monstruo_que_tapa
+L 0x412C tapa_la_vista
+L 0x4189 hasta_donde_se_ve Cinco casillas como mucho
+L 0x41E2 es_pared
+L 0x41FA pinta_nivel
+L 0x4242 siembra_del_piso semilla + 5 * x + 3 * y + 17 * nivel: el piso sale igual cada vez que se entra
+L 0x4269 nace_monstruo
+L 0x4428 hace_el_piso
+L 0x4858 media_vuelta
+L 0x48A5 gira_izquierda
+L 0x48F0 gira_derecha
+L 0x493C adelante
+L 0x499B mueve_jugador
+L 0x49B0 pinta_vista
+L 0x4EA9 sube_un_piso
+L 0x4FB6 baja_un_piso
+L 0x4FEC ataca_monstruo
+L 0x5323 mueve_monstruo
+L 0x5443 turno_de_los_monstruos
+L 0x5628 empieza_mazmorra
+L 0x5675 mira_mision Si el vencido es el que pidio algun rey
+L 0x56BE a_que_distancia
+L 0x57AA golpea
+L 0x5AFC ataca
+L 0x5C64 sale_monstruo
+L 0x5D79 abre_cofre
+L 0x5E5C desactiva_y_abre Los hechizos de abrir y de desarmar: sin trampa
+L 0x5EA8 lanza_hechizo
+L 0x6386 reza Uno de los diez hechizos al azar, menos el proyectil magico
+L 0x650B cumple_mision
+L 0x65C0 apunta_trozo
+L 0x65E2 recupera_trozo
+L 0x6604 guarda_estado
+L 0x6718 recupera_estado
+L 0x6D21 signo
+L 0x7DDF orden_estado
+L 0x825D pinta_figura El dibujo L a la distancia E: los que son mapas de puntos, encogidos; los demas, a lineas
+L 0x82F9 punto_de_la_figura
+L 0x833F pinta_columna
+L 0x8369 repite_orden
+L 0x837E mide_la_figura
+L 0x887B paleta_de_mazmorra
+L 0x888A paleta_normal
+L 0x8899 pon_paleta
+L 0x296E pide_disco_de_personajes Nadie la llama en este programa
+L 0x89C6 nada
+L 0x8AAE siembra
+L 0x967E aborta
+L 0xAE9A rsvstk
+D 0x8AD3 0x8AE7 ruidos Las diez rutinas de ruido
+F 0x8AD3 w5
+L 0x8C89 m_nada_1
+L 0x8C8C m_nada_2
+L 0x2EFE orden_mirar
+L 0x5B83 busca_puerta_secreta La orden I, mirando a una pared: si es de las falsas, sale la puerta
+L 0x0100 arranque
+L 0x6AAA prepara_arma
+L 0x6AD5 prepara_armadura
+L 0x6B00 prepara_hechizo
+L 0x6C49 pinta_experiencia
+L 0x6C65 pinta_experiencia_ya
+L 0x6C7E pinta_dinero
+L 0x6C9A pinta_dinero_ya
+L 0x860D adorno_izquierdo
+L 0x8C7A m_prepara
+L 0x8C7D m_calla
+L 0x8C80 m_carga
+L 0x8C83 m_toca
+L 0x8C86 m_quita
+L 0x8DDB m_gancho
+L 0x8FC0 m_calla_canal
+L 0xAECD bdos La funcion A de MSX-DOS
+L 0xAFC4 min
+L 0xB16D largo_suma
+L 0xB21C valor_absoluto
+L 0xB28E pila_n
+D 0x6D42 0x6D62 alcance_de_armas A cuantas casillas llega cada arma; 0, con esa no se ataca
+F 0x6D42 w8
+D 0x6D62 0x6D82 nombres_de_armas 
+F 0x6D62 w8
+D 0x6DED 0x6DF5 nombres_de_razas 
+F 0x6DED w8
+D 0x6E0B 0x6E13 nombres_de_oficios 
+F 0x6E0B w8
+D 0x6E29 0x6E37 nombres_de_atributos 
+F 0x6E29 w8
+D 0x6E60 0x6E76 nombres_de_hechizos 
+F 0x6E60 w8
+D 0x6ECD 0x6ED9 nombres_de_armaduras 
+F 0x6ECD w8
+D 0x6EFD 0x6F0D nombres_de_transportes 
+F 0x6EFD w8
+D 0x6F35 0x6F3D nombres_de_gemas 
+F 0x6F35 w8
+D 0x6F5B 0x6F63 ficheros_de_personajes 
+F 0x6F5B w8
+D 0x6F8F 0x6FAD nombres_de_monstruos De los quince que andan por el mundo
+F 0x6F8F w8
+D 0x702B 0x7041 palabras_de_hechizos Lo que se dice al lanzar cada uno
+F 0x702B w8
+D 0x70C1 0x716B nombres_de_sitios Los 84 pueblos, castillos, monumentos y mazmorras, contando desde el 1
+F 0x70C1 w8
+D 0x751F 0x7527 nombres_de_continentes 
+F 0x751F w8
+D 0x7558 0x7568 nombres_de_princesas 
+F 0x7558 w8
+D 0x75B8 0x7A68 gente_de_los_planos Los quince habitantes de cada uno de los diez planos: dibujo, columna, fila y vida
+F 0x75B8 w4
+D 0x7A68 0x7A74 dano_y_botin El juego la lee con el numero del monstruo, de 0 a 14, y solo tiene seis datos: del septimo en adelante coge los de la tabla de detras
+F 0x7A68 w8
+D 0x7A74 0x7A92 vida_de_monstruos La vida con que nacen, entre diez
+F 0x7A74 w8
+D 0x7A92 0x7AC4 suelta_8201 Del 2 al 10, de tres en tres: ninguna instruccion la nombra
+F 0x7A92 w8
+D 0x7AC4 0x7AD4 alcanzan_al_jugador De cada cien veces, cuantas se mueve un monstruo, segun el transporte del jugador
+F 0x7AC4 w8
+D 0x7AD4 0x7AE4 pasos_por_racion Cuantos turnos dura una racion de mas, segun el transporte
+F 0x7AD4 w8
+D 0x7AE4 0x7AF4 premio_del_monumento Que atributo sube cada monumento; 0, ninguno; 6, inteligencia
+F 0x7AE4 w8
+D 0x7AF4 0x7B02 mensajes_de_paso 
+F 0x7AF4 w8
+D 0x7B69 0x7B73 nombres_de_rumbos 
+F 0x7B69 w8
+D 0x7B8A 0x7B96 perspectiva_x Donde caen las esquinas del pasillo, a cada distancia
+F 0x7B8A w8
+D 0x7B96 0x7BA2 perspectiva_y 
+F 0x7B96 w8
+D 0x7BA2 0x7BC2 secretas_a Las dieciseis casillas donde pueden ir las paredes con puerta secreta o los campos de fuerza
+F 0x7BA2 w8
+D 0x7BC2 0x7BE2 secretas_b 
+F 0x7BC2 w8
+D 0x7BE2 0x7C14 nombres_de_mazmorra Los veinticinco de las mazmorras
+F 0x7BE2 w8
+D 0x28B1 0x28B3 puntero_aviso Al texto de "aqui no se puede dejar"; aqui no lo usa nadie
+L 0x8B97 ruido_0 Cuando: no se puede pasar, o choque
+L 0x8AE7 ruido_1 Cuando: orden que no vale
+L 0x8B45 ruido_2 Cuando: golpe
+L 0x8AEC ruido_3 Cuando: ataca el enemigo
+L 0x8B63 ruido_4 Cuando: un paso
+L 0x8BAD ruido_5 Cuando: sale un hechizo
+L 0x8B28 ruido_6 Cuando: no sale el hechizo
+L 0x8BB4 ruido_7 Cuando: golpe o tiro del jugador
+L 0x8B79 ruido_8 Cuando: disparo en el espacio
+L 0x8B10 ruido_9 Cuando: el motor de la nave
+L 0xB1AC largo_comparado
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x4242 La planta de cada piso sale de la semilla del personaje, la columna y la fila de la entrada y el nivel: siempre la misma para el mismo personaje.
+B 0x4428 11 x 11 casillas. Los pilares y el borde son paredes; entre ellos, cada hueco es pared, puerta secreta, puerta o pasillo.
+B 0x4428 Despues, 2 x nivel + 1 remiendos: pared, o campo de fuerza 95 de cada 255. Los cofres y los ataudes salen con el reloj: esos si cambian.
+B 0x4269 Cinco clases por cada dos pisos: (nivel - 1)/2 x 5 + 0..4, y de cada clase uno a la vez. Vida: clase + azar(1, nivel x nivel + 1) + 10.
+B 0x57AA Experiencia azar(2, nivel x nivel + 10), y al salir se recibe en vida el doble de lo ganado. Dinero azar(2, 3 x nivel + clase + 10).
+B 0x57AA El que cae deja sitio: nace otro en el acto.
+B 0x4FEC Acierta si azar(1,255) pasa de 56 + 8 x armadura + aguante/2. Quita nivel + clase x clase; por encima de 255, azar(clase + 1, 255).
+B 0x4FEC El 2 roba un arma, el 9 deshace la armadura, el 16 se come la mitad de la comida.
+B 0x4FEC OJO: el 21 divide la inteligencia por la mitad dos veces seguidas y suma 5.
+B 0x5D79 Sin agilidad para la trampa (azar(1,75)) se pierde de vida el nivel; al ladron no le pasa. Dentro, azar(3, nivel x nivel + 9).
+B 0x5C64 Lo que puede haber dentro de un ataud: un monstruo del piso.
+B 0x6386 Lanza uno al azar del 1 al 10; si toca el 4, que no tiene uso, el siguiente.
+B 0x5EA8 Open y Unlock, el ataud y el cofre de debajo sin trampa; Magic Missile, a cinco casillas; las escaleras solo donde la columna o la fila son impares; Blink, a otra casilla; Create y Destroy, un campo de fuerza delante; Kill, 10.000.
+B 0x5B83 Con la I: si delante hay una puerta secreta pasa a ser puerta.
+B 0x650B Solo cuenta el monstruo si el rey ya lo ha encargado.
+B 0x5675 9 cubo gelatinoso, 14 carrion creeper, 19 lich y 24 balron: los cuatro que piden los reyes pares.

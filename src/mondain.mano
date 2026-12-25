@@ -1,0 +1,291 @@
+# MONDAIN.COM
+D 0x0155 0x0165 nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x0165 0x0167 raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x0167 0x0169 oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x0169 0x016B sexo 0 hombre, 1 mujer
+D 0x016B 0x016D vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x016D 0x016F fuerza 
+D 0x016F 0x0171 agilidad 
+D 0x0171 0x0173 aguante 
+D 0x0173 0x0175 carisma 
+D 0x0175 0x0177 sabiduria 
+D 0x0177 0x0179 inteligencia 
+D 0x0179 0x017B dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x017B 0x017D experiencia 
+D 0x017D 0x017F comida 
+D 0x017F 0x0181 arma La que se lleva en la mano, de 0 a 15
+D 0x0181 0x0183 hechizo El que esta preparado, de 0 a 10
+D 0x0183 0x0185 armadura La que se lleva puesta, de 0 a 5
+D 0x0185 0x0187 transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x0187 0x0189 semilla La del azar, que nace al crear el personaje
+D 0x0189 0x018B x Columna del mapa, de 0 a 167
+D 0x018B 0x018D y Fila del mapa, de 0 a 155
+D 0x018D 0x018F con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x018F 0x01A1 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x01A1 0x01A9 gemas Roja, verde, azul y blanca
+D 0x01A9 0x01B5 armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x01B5 0x01D5 armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x01D5 0x01EB hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x01EB 0x01FB transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x01FB 0x01FD naves_derribadas 
+D 0x01FD 0x01FF ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x01FF 0x0201 cuantos_guardados 
+D 0x0201 0x0203 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x0203 0x0209 pasos_guardados_alto 
+D 0x0209 0x0489 cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x34B3 0x34B5 arg_ficha argv[1]: el numero del personaje, de 1 a 4
+D 0x014A 0x014C sitio
+D 0x014C 0x014E repintar
+D 0x0151 0x0153 rayo_x Donde aparece el hueco en el suelo
+D 0x0153 0x0155 rayo_y
+D 0x34CD 0x34CF color_blanco
+D 0x34CF 0x34D1 color_1
+D 0x34D1 0x34D3 color_rojo
+D 0x34D3 0x34D5 color_texto
+D 0x34D5 0x34D7 mx Columna del jugador, de 0 a 18
+D 0x34D7 0x34D9 my Fila, de 0 a 8
+D 0x34D9 0x34DB modx Columna de Mondain
+D 0x34DB 0x34DD mody Fila de Mondain
+D 0x34DD 0x34DF fuerza_mondain Lo que aguanta: empieza con 1.000
+D 0x34DF 0x34E1 rayo_paso De 0 a 6; -1 si no hay
+D 0x34E1 0x34E3 parpadeo
+D 0x34E3 0x34E5 gema_paso El dibujo de la gema del mal, de 1 a 4; 0, si esta quieta
+D 0x34E5 0x34E7 gema_sentido
+D 0x34E7 0x3592 sala La sala: 19 columnas de 9 casillas. 5, muro de fuego; 6, la gema
+F 0x34E7 9
+D 0x3592 0x3594 mondain_dibujo 2 de mago, 11 de murcielago, 4 caido
+D 0x3594 0x3596 mondain_paso
+D 0x3596 0x3598 mondain_modo 20 ataca, 40 huye, 30 muerto
+D 0x3598 0x359A despierto
+D 0x359A 0x359C gema_rota
+D 0x359C 0x359E ganado
+D 0x755E 0x75FF rotulo_variables
+D 0x75FF 0x78A4 cuento_final El texto que sube: 0 y un numero son otras tantas pausas y 2 cambia de color
+D 0x78F2 0x7902 paleta_relampago
+D 0x7902 0x7910 orden_casilla
+L 0x359E espera_tecla_65535 Nadie la llama en este programa
+L 0x35BD marco_grande
+L 0x35FE letrero_grande
+L 0x3619 letrero_texto
+L 0x3627 marco_del_letrero
+L 0x3668 letrero_vacio
+L 0x3683 suena
+L 0x3692 orden_pasar
+L 0x369C orden_desconocida
+L 0x36B0 orden_ruido
+L 0x3723 espera_direccion
+L 0x3770 sale_el_hechizo
+L 0x3799 cerca_de_mondain
+L 0x3817 anda El fuego quita la decima parte de la vida
+L 0x39BE golpea
+L 0x3B1A ataca_en_direccion
+L 0x3B83 pide_direccion_y_ataca
+L 0x3BC4 orden_atacar
+L 0x3C21 dano_del_hechizo
+L 0x3C73 reza
+L 0x3C99 hechizo_crear
+L 0x3D5F hechizo_destruir
+L 0x3E11 hechizo_matar Le dobla la fuerza a Mondain
+L 0x3E7D hechizo_proyectil
+L 0x3F00 hechizo_trasladar
+L 0x3FB5 lanza_hechizo
+L 0x4017 orden_hechizo
+L 0x41AD orden_coger La gema: cuesta tres cuartos de la vida
+L 0x4285 orden_mirar
+L 0x4309 no_vale
+L 0x4312 orden_subir
+L 0x431C orden_soltar
+L 0x4327 orden_entrar
+L 0x4332 orden_disparar
+L 0x4341 orden_salto
+L 0x4354 orden_escalera
+L 0x4360 orden_abrir
+L 0x436B orden_guardar
+L 0x437E orden_robar
+L 0x43A1 orden_hablar
+L 0x43CB orden_forzar
+L 0x43D6 orden_vista
+L 0x43E6 orden_bajar
+L 0x43F1 pide_disco_del_juego
+L 0x44A2 pide_disco_de_personajes
+L 0x4553 muere
+L 0x45E4 muere_del_todo
+L 0x45F6 pinta_sala
+L 0x466B dx_de
+L 0x4681 dy_de
+L 0x4697 anima
+L 0x47C7 mueve_mondain
+L 0x4864 recibe_dano
+L 0x48B6 mondain_golpea
+L 0x4921 mondain_hechiza
+L 0x4B1F turno_de_mondain
+L 0x4C9B estado_de_mondain
+L 0x4E35 lee_orden
+L 0x4E6A cuento_1
+L 0x4FBF cuento_2
+L 0x50AC cuento_3
+L 0x50F9 cuento_4
+L 0x5190 cuento_del_viaje
+L 0x51A8 creditos
+L 0x5545 mondain_vencido
+L 0x55CF final
+L 0x5622 principal
+L 0x6893 lee_fichero
+L 0x68D7 escribe_fichero
+L 0x691B recupera_ficha
+L 0x6949 guarda_ficha_en_vram
+L 0x6977 lee_personaje
+L 0x69CD graba_personaje
+L 0x6A71 continente
+L 0x6ADC barra_de_abajo
+L 0x6B1F barra_de_arriba
+L 0x6B4C marco_de_preparar
+L 0x6B8F vuelve_al_marco
+L 0x6BC2 elige_de_la_lista
+L 0x6D0E prepara_arma
+L 0x6D3A prepara_armadura
+L 0x6D66 prepara_hechizo
+L 0x6D92 orden_preparar
+L 0x6E07 pinta_vida
+L 0x6E65 pinta_comida
+L 0x6EC3 pinta_experiencia
+L 0x6EFD pinta_dinero
+L 0x6F37 pinta_marcador
+L 0x6FA7 dice
+L 0x6FD6 pagina_siguiente
+L 0x7016 lista_de_cosas
+L 0x70CF orden_estado
+L 0x73AD espera_espacio
+L 0x7403 texto_que_sube El cuento del final, punto a punto con el registro 23 del VDP
+L 0x74AD pausa
+L 0x74BA sube_un_punto
+L 0x74D2 situa_en_rotulo
+L 0x74DD letra_en_rotulo
+L 0x78A4 paleta_normal
+L 0x78CB paleta_del_relampago
+L 0x7910 pinta_casilla El dibujo L en la columna DE y la fila BC de la sala
+L 0x7A3E borra_todo
+L 0x7A8C adorno_izquierdo
+L 0x7B33 pon_texto_vuelto
+L 0x8094 siembra
+L 0x8000 nada
+L 0x821F empieza_musica
+L 0x8235 acaba_musica
+L 0x8241 musica
+L 0x829A m_prepara
+L 0x829D m_calla
+L 0x82A0 m_carga
+L 0x82A3 m_toca
+L 0x82A6 m_quita
+L 0x9660 aborta
+L 0xB35A rsvstk
+D 0x8126 0x813A ruidos Las diez rutinas de ruido
+F 0x8126 w5
+L 0x82A9 m_nada_1
+L 0x82AC m_nada_2
+L 0x83B4 m_toca_ya
+L 0x83CB m_quita_ya
+L 0xB723 mete_en_pila_8
+L 0xB729 mete_en_pila_7
+L 0xB735 mete_en_pila_5
+L 0xB75A pila_7
+L 0xB766 pila_5
+L 0x6AA3 lee_orden_un_rato
+L 0x0100 arranque
+L 0x40D6 gema_en
+L 0x4131 gema_en_no
+L 0x4135 gema_al_lado
+L 0x7C3C situa El cursor en la columna HL y el renglon DE
+L 0x82D2 m_calla_ya
+L 0x82E8 m_carga_ya
+L 0x82F1 m_busca_nombre
+L 0x82F4 m_salta_nombre
+L 0x82FB m_reintenta
+L 0x83FB m_gancho
+L 0x85E0 m_calla_canal
+L 0xB38D bdos La funcion A de MSX-DOS
+L 0xB484 max
+L 0xB48B min
+L 0xB634 largo_suma
+L 0xB6E3 valor_absoluto
+D 0x5846 0x5866 alcance_de_armas 
+F 0x5846 w8
+D 0x5866 0x5886 nombres_de_armas 
+F 0x5866 w8
+D 0x58F1 0x58F9 nombres_de_razas 
+F 0x58F1 w8
+D 0x590F 0x5917 nombres_de_oficios 
+F 0x590F w8
+D 0x592D 0x593B nombres_de_atributos 
+F 0x592D w8
+D 0x5965 0x597B nombres_de_hechizos 
+F 0x5965 w8
+D 0x59D2 0x59DE nombres_de_armaduras 
+F 0x59D2 w8
+D 0x5A02 0x5A12 nombres_de_transportes 
+F 0x5A02 w8
+D 0x5A3A 0x5A42 nombres_de_gemas 
+F 0x5A3A w8
+D 0x5A60 0x5A68 ficheros_de_personajes 
+F 0x5A60 w8
+D 0x5A94 0x5AB2 nombres_de_monstruos 
+F 0x5A94 w8
+D 0x5B30 0x5B46 palabras_de_hechizos 
+F 0x5B30 w8
+D 0x5BC6 0x5C70 nombres_de_sitios 
+F 0x5BC6 w8
+D 0x60D1 0x60D9 nombres_de_continentes 
+F 0x60D1 w8
+D 0x610A 0x611A nombres_de_princesas 
+F 0x610A w8
+D 0x616A 0x661A gente_de_los_planos La misma lista que en TOWN.COM; aqui no la usa nadie
+F 0x616A w4
+D 0x661A 0x6626 dano_y_botin 
+F 0x661A w8
+D 0x6626 0x6644 vida_de_monstruos 
+F 0x6626 w8
+D 0x6644 0x6676 suelta_8201 
+F 0x6644 w8
+D 0x6676 0x6686 alcanzan_al_jugador 
+F 0x6676 w8
+D 0x6686 0x6696 pasos_por_racion 
+F 0x6686 w8
+D 0x6696 0x66A6 premio_del_monumento 
+F 0x6696 w8
+D 0x66A6 0x66B4 mensajes_de_paso 
+F 0x66A6 w8
+D 0x671B 0x6725 nombres_de_rumbos 
+F 0x671B w8
+D 0x673C 0x6748 perspectiva_x Donde caen las esquinas del pasillo, a cada distancia
+F 0x673C w8
+D 0x6748 0x6754 perspectiva_y 
+F 0x6748 w8
+D 0x6754 0x6774 secretas_a Las dieciseis casillas donde pueden ir las paredes con puerta secreta o los campos de fuerza
+F 0x6754 w8
+D 0x6774 0x6794 secretas_b 
+F 0x6774 w8
+D 0x6794 0x67C6 nombres_de_mazmorra Los veinticinco de las mazmorras
+F 0x6794 w8
+L 0x81EA ruido_0 Cuando: no se puede pasar, o choque
+L 0x813A ruido_1 Cuando: orden que no vale
+L 0x8198 ruido_2 Cuando: golpe
+L 0x813F ruido_3 Cuando: ataca el enemigo
+L 0x81B6 ruido_4 Cuando: un paso
+L 0x8200 ruido_5 Cuando: sale un hechizo
+L 0x817B ruido_6 Cuando: no sale el hechizo
+L 0x8207 ruido_7 Cuando: golpe o tiro del jugador
+L 0x81CC ruido_8 Cuando: disparo en el espacio
+L 0x8163 ruido_9 Cuando: el motor de la nave
+L 0xB673 largo_comparado
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x48B6 OJO: la armadura suma en vez de restar, y como 185 - aguante/2 por 2 ya pasa siempre de 255, acierta siempre.
+B 0x48B6 Quita vida/32 + azar(1,20).
+B 0x4921 Uno de tres: magic missile, azar(1,100); mind blaster, la octava parte de cada atributo; psionic shock, vida/32.
+B 0x4B1F Despierta al llegar junto a la gema, al cogerla o al atacar. Caido con la gema entera recupera 25 por turno, y huyendo, 5 cuando no puede moverse.
+B 0x4C9B Por encima de 500 es mago y ataca; hasta 500, murcielago y huye. A cero muere de verdad solo si la gema esta rota.
+B 0x4C9B El fuego sale 35 de cada 200 turnos.
+B 0x41AD Romper la gema cuesta tres cuartos de la vida.
+B 0x3E11 Una trampa: Kill le dobla la fuerza.
+B 0x3B1A Como en el mundo, pero cada numero de arma suma 3 y no 8.
+B 0x3770 Sale si azar(1,249) < inteligencia + 160; al clerigo, siempre.

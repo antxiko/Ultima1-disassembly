@@ -1,0 +1,1010 @@
+# original, como se ve en la pantalla	espanol	ingles
+Ultima I	Ultima I	Ultima I
+The First Age of Darkness	La primera edad de las tinieblas	The First Age of Darkness
+Copyright 1980 by	Copyright 1980 de	Copyright 1980 by
+Richard A. Garriott	Richard A. Garriott	Richard A. Garriott
+1986 by Origin Systems Inc.	1986 de Origin Systems Inc.	1986 by Origin Systems Inc.
+Original version by	Versión original de	Original version by
+Translation work by	Conversión de	Translation work by
+SuperStation Inc. & DeskTop Inc.	SuperStation Inc. & DeskTop Inc.	SuperStation Inc. & DeskTop Inc.
+Produced  by Newtopia planning	Producido por Newtopia planning	Produced  by Newtopia planning
+Presented by Ponycanyon Inc.	Presentado por Ponycanyon Inc.	Presented by Ponycanyon Inc.
+origin.bin	origin.bin	origin.bin
+title.dif	title.dif	title.dif
+title.bin	title.bin	title.bin
+rb	rb	rb
+ULTIMA and LORD BRITISH	ULTIMA y LORD BRITISH	ULTIMA and LORD BRITISH
+are registered	son marcas	are registered
+trademarks of Richard Garriott	registradas de Richard Garriott	trademarks of Richard Garriott
+and Origin Systems, Inc.	y de Origin Systems, Inc.	and Origin Systems, Inc.
+IBM Conversion by John Fachini	Versión para IBM de John Fachini	IBM Conversion by John Fachini
+MSX Conversion by DeskTop Inc.	Versión para MSX de DeskTop Inc.	MSX Conversion by DeskTop Inc.
+gen.com	gen.com	gen.com
+ウルティマ ディスクを ドライブ1に いれ、	Mete el disco de Ultima en la unidad 1	Put the Ultima disk in drive 1
+スペースキーを おしてください !	¡y pulsa la barra espaciadora!	and press the space bar!
+...a new release of the best	...una nueva edición del juego de rol	...a new release of the best
+selling personal computer	para ordenador personal	selling personal computer
+role-playing adventure...	más vendido...	role-playing adventure...
+...Lord British's original	...la obra maestra original	...Lord British's original
+fantasy masterpiece...	de la fantasía de Lord British...	fantasy masterpiece...
+Presents...	Presenta...	Presents...
+font.bin	font.bin	font.bin
+con	con	con
+*:|out	*:|out	*:|out
+<*:|	<*:|	<*:|
+bad temporary drive 	unidad temporal errónea 	bad temporary drive 
+r	r	r
+can't open: 	no se puede abrir: 	can't open: 
+can't make: 	no se puede crear: 	can't make: 
+execl: progname is missing	execl: falta el nombre del programa	execl: progname is missing
+Can't exec: 	No se puede ejecutar: 	Can't exec: 
+CON	CON	CON
+LST	LST	LST
+PRN	PRN	PRN
+AUX	AUX	AUX
+NUL	NUL	NUL
+ULT?????MCP	ULT?????MCP	ULT?????MCP
+ULT13	ULT13	ULT13
+ULT1	ULT1	ULT1
+ULT23	ULT23	ULT23
+ULT7	ULT7	ULT7
+ULT6	ULT6	ULT6
+ULT12R	ULT12R	ULT12R
+ULT16R	ULT16R	ULT16R
+ULT22	ULT22	ULT22
+ULT19	ULT19	ULT19
+TEST	TEST	TEST
+Human	Humano	Human
+Elf	Elfo	Elf
+Dwarf	Enano	Dwarf
+Bobbit	Bobbit	Bobbit
+Fighter	Guerrero	Fighter
+Cleric	Clérigo	Cleric
+Wizard	Mago	Wizard
+Thief	Ladrón	Thief
+player1.u1	player1.u1	player1.u1
+player2.u1	player2.u1	player2.u1
+player3.u1	player3.u1	player3.u1
+player4.u1	player4.u1	player4.u1
+*** Ultima I ***	*** Ultima I ***	*** Ultima I ***
+くらく ふかい ダンジョンから	De la mazmorra oscura y profunda	From the dark, deep dungeon
+はるかなる うちゅうへ	al lejano espacio	to far-off space
+a) キャラクターさくせい	a) Crear un personaje	a) Create a character
+b) ゲームスタート	b) Empezar la partida	b) Start the game
+どちらに しますか?: 	¿Qué eliges?: 	Which one?: 
+しゅぞくの せんたく:	Elige la raza:	Choose your race:
+a)  Human(にんげん)	a)  Human (humano)	a)  Human
+b)  Elf(エルフ)	b)  Elf (elfo)	b)  Elf
+c)  Dwarf(ドワーフ)	c)  Dwarf (enano)	c)  Dwarf
+d)  Bobbit(ボビット)	d)  Bobbit	d)  Bobbit
+しゅぞく:	Raza:	Race:
+せいべつの せんたく:	Elige el sexo:	Choose your sex:
+a)  Male(おとこ)	a)  Male (hombre)	a)  Male
+b)  Female(おんな)	b)  Female (mujer)	b)  Female
+せいべつ:	Sexo:	Sex:
+Male(おとこ)	Male (hombre)	Male
+Female(おんな)	Female (mujer)	Female
+しょくぎょうの せんたく:	Elige el oficio:	Choose your profession:
+a)  Fighter(せんし)	a)  Fighter (guerrero)	a)  Fighter
+b)  Cleric(そうりょ)	b)  Cleric (clérigo)	b)  Cleric
+c)  Wizard(まじゅつし)	c)  Wizard (mago)	c)  Wizard
+d)  Thief(とうぞく)	d)  Thief (ladrón)	d)  Thief
+しょくぎょう:	Oficio:	Profession:
+そのキャラクターの なまえは: 	¿Cómo se llama el personaje?: 	What is the character's name?: 
+<08> <08>	(borra una letra)	(rubs out a letter)
+このキャラクターを ほぞんしますか? (Y-N)	¿Guardar este personaje? (Y-N)	Save this character? (Y-N)
+Yes	Sí	Yes
+のこっている のうりょく ポイント:	Puntos de habilidad que quedan:	Ability points left:
+Strength(つよさ)......10	Strength (fuerza)......10	Strength......10
+Agility(すばやさ).....10	Agility (agilidad).....10	Agility.....10
+Stamina(たいりょく).....10	Stamina (aguante).....10	Stamina.....10
+Charisma(みりょく).....10	Charisma (carisma).....10	Charisma.....10
+Wisdom(かしこさ).......10	Wisdom (sabiduría).......10	Wisdom.......10
+Intelligence(ちりょく).10	Intelligence (inteligencia).10	Intelligence.10
+じょうげのいどうキーでのうりょくを せんたくし、	Con las flechas de arriba y abajo se elige la habilidad	Choose an ability with the up and down keys
+さゆうの いどうキーでのうりょくを かげんします。	y con las de los lados se sube o se baja.	and raise or lower it with the left and right keys.
+せっていがおわったらスペースキーをおしてください。	Cuando acabes, pulsa la barra espaciadora.	When you have finished, press the space bar.
+せっていをとちゅうでやめるときは ESCキーをおすと、	Si lo quieres dejar a medias, pulsa ESC	To give up halfway, press ESC
+さいしょの メニューに もどります	y volverás al primer menú	and you go back to the first menu
+ キャラクターの さくせい 	 Crear un personaje 	 Create a character 
+wb	wb	wb
+キャラクターディスクのかきこみに しっぱいしました	No se ha podido grabar en el disco de personajes	Could not write to the character disk
+ドライブに キャラクターディスクを いれて	Mete el disco de personajes en la unidad	Put the character disk in the drive
+リターンキーを おしてください	y pulsa RETURN	and press RETURN
+ウルティマディスクをドライブにいれ	Mete el disco de Ultima en la unidad	Put the Ultima disk in the drive
+スペースキーをおしてください。	y pulsa la barra espaciadora.	and press the space bar.
+キャラクタディスクをドライブにいれ	Mete el disco de personajes en la unidad	Put the character disk in the drive
+) 	) 	) 
+ キャラクターの おきかえ 	 Cambiar un personaje por otro 	 Replace a character 
+これいじょう とうろくすることが できません!!	¡¡No se pueden apuntar más!!	No more can be registered!!
+もし あたらしい キャラクターに おきかえたいときは	Si quieres poner uno nuevo en lugar de otro,	If you want to replace one with a new character,
+そのばんごうを にゅうりょく してください	escribe su número	enter its number
+ただし,ふるい キャタクターは きえてしまいます	Pero el personaje viejo se borra	But the old character will be lost
+ESCキーを おせば おきかえを せずに	Con ESC no se cambia nada	Press ESC to replace nothing
+メインメニューに もどります	y se vuelve al menú principal	and return to the main menu
+しばらく おまちください	Espera un momento	Please wait a moment
+out.com	out.com	out.com
+ キャラクターの せんたく 	 Elegir personaje 	 Choose a character 
+さいしょに キャラクターを さくせい してください	Primero tienes que crear un personaje	First create a character, please
+リタ-ンキーをおせばキャラクターさくせいをはじめます	Con RETURN se empieza a crear uno	Press RETURN to start creating one
+メインメニューへは ESCキーをおすと もどります	Con ESC se vuelve al menú principal	Press ESC to return to the main menu
+きぼうするキャラクターのばんごうをいれてください	Escribe el número del personaje que quieras	Enter the number of the character you want
+ESCキーでメインメニューに もどります 	Con ESC se vuelve al menú principal 	ESC returns to the main menu 
+キャラタ-ディスクを ドライブ1にいれてください	Mete el disco de personajes en la unidad 1	Put the character disk in drive 1
+はじめてプレイするときには、	La primera vez que juegues,	The first time you play,
+フォ-マットしたディスクを	mete en la unidad 1	put a formatted disk
+ドライブ1にいれてください。	un disco formateado.	in drive 1.
+これからは、そのディスクが	Desde entonces, ese disco	From then on, that disk
+キャラクタ-ディスクになります。	será el disco de personajes.	will be the character disk.
+ディスクのいれかえがすんだら、	Cuando hayas cambiado el disco,	When you have swapped the disks,
+スペ-スキ-をおしてください。	pulsa la barra espaciadora.	press the space bar.
+ ドライブにいれたディスクは,	 El disco que has metido,	 The disk you have put in,
+  しじがあるまで いれかえないでください.	  no lo cambies hasta que se te diga.	  do not swap it until you are told to.
+ディスクに、ライトプロテクトが かかっています !	¡El disco está protegido contra escritura!	The disk is write-protected!
+ディスクの ライトプロテクトをはずして	Quítale la protección	Remove the write protection
+スペースキーを おしてください.	y pulsa la barra espaciadora.	and press the space bar.
+<	<	<
+|	|	|
+a:$$$.sub	a:$$$.sub	a:$$$.sub
+_:|out	_:|out	_:|out
+can't expand	no se puede expandir	can't expand
+can't open: stderr	no se puede abrir: stderr	can't open: stderr
+w	w	w
+CON:	CON:	CON:
+can't open:	no se puede abrir:	can't open:
+nul:	nul:	nul:
+axi:	axi:	axi:
+rdr:	rdr:	rdr:
+axo:	axo:	axo:
+pun:	pun:	pun:
+prn:	prn:	prn:
+lst:	lst:	lst:
+con:	con:	con:
+ココニハ ノコセナイ!	¡Aquí no se puede dejar!	You can't leave it here!
+ゲーム	Juego	Game
+の おんがくを	: la música	: the music
+onに します	se enciende	goes on
+offに します	se apaga	goes off
+パス	Paso	Pass
+なんだって	¿Qué dices?	What did you say?
+MSXTILES.BIN	MSXTILES.BIN	MSXTILES.BIN
+SKULL.BIN	SKULL.BIN	SKULL.BIN
+MSXTOWN.BIN	MSXTOWN.BIN	MSXTOWN.BIN
+MSXDANG.BIN	MSXDANG.BIN	MSXDANG.BIN
+map.bin	map.bin	map.bin
+Outside,Town,Dungeon	Exterior, pueblo, mazmorra	Outside,Town,Dungeon
+Programed by JH1NRR	Programado por JH1NRR	Programed by JH1NRR
+PC-VAN: AKC86321	PC-VAN: AKC86321	PC-VAN: AKC86321
+で こうげき!	: ¡al ataque!	: attack!
+?	?	?
+: 	: 	: 
+のりものから おりよ	Baja antes del vehículo	Get out of your vehicle first
+のれない!	¡No se puede subir!	You can't board it!
+に のった!	: ¡has subido!	: you got on!
+space.com	space.com	space.com
+mondain.com	mondain.com	mondain.com
+のりものの そうさの ほうほうが わからない	No sabes cómo se maneja este vehículo	You don't know how to operate this vehicle
+どこに いくのか わからない !!	¡¡ni a dónde va!!	nor where it goes!!
+まほう 	Hechizo 	Magic 
+まほうを つかいきった!	¡No te quedan de ese hechizo!	You have none of that spell left!
+しっぱいした,ここでは つかえない!	Ha fallado, ¡aquí no sirve!	It failed, you can't use it here!
+すてる?	¿Soltar?	Drop?
+はいる:	Entrar:	Enter:
+まちに はいった	: has entrado en el pueblo	: you entered the town
+しろに はいった	: has entrado en el castillo	: you entered the castle
+サインポスト	el monumento	the signpost
+に はいった	: has entrado	: you entered
+ダンジョン	la mazmorra	the dungeon
+しゃげき 	Disparar 	Fire 
+なに?	¿Qué?	What?
+キャノン ホウ: 	Cañón, hacia: 	Cannon, direction: 
+レーザ ホウ: 	Láser, hacia: 	Laser, direction: 
+とる?	¿Coger?	Get?
+ハイパージャンプ?	¿Salto al hiperespacio?	Hyperjump?
+じょうほう,ちょうさ	Información, mirar	Inform, search
+の まち	: un pueblo	: a town
+うみの うえ	Sobre el mar	On the sea
+しんりんの なか	En el bosque	In the woods
+の とち	: sus tierras	: its lands
+のぼり,くだり	Subir, bajar	Climb, descend
+あける?	¿Abrir?	Open?
+ほぞん -	Guardar -	Save -
+ぬすむ?	¿Robar?	Steal?
+とりひき,はなしを する?	¿Comerciar, hablar?	Transact, talk?
+がめんきりかえ?	¿Cambiar de vista?	Change view?
+ほこうちゅうだ!	¡Ya vas a pie!	You are already on foot!
+おりることはできない	No se puede bajar	You can't get off
+おりる	Bajar	Get off
+は しんでしまった...	ha muerto...	has died...
+ふっかつ した!	¡Ha resucitado!	Resurrected!
+に こうげき された!!	: ¡¡te ha atacado!!	attacked you!!
+はずれた!	¡Ha fallado!	Missed!
+あたった! 	¡Te ha dado! 	Hit! 
+ あたった!.	 ¡Te ha dado!	 Hit!
+の 	の 	's 
+ダメージ	daño	damage
+を うけた	: lo que has recibido	taken
+town.com	town.com	town.com
+C	C (castillo)	C (castle)
+T	T (pueblo)	T (town)
+dg.com	dg.com	dg.com
+D	D (mazmorra)	D (dungeon)
+かんりょう	hecho	done
+を やっつけた!	: ¡vencido!	defeated!
+に きずを あたえた!	: ¡herido!	wounded!
+を あたえた	: el que has hecho	dealt
+を はずした!	: ¡has fallado!	: you missed!
+なにも おきない	No pasa nada	Nothing happens
+"DELCIO-ERE-UI" 	"DELCIO-ERE-UI" 	"DELCIO-ERE-UI" 
+"INTERFICIO-NUNC!" 	"INTERFICIO-NUNC!" 	"INTERFICIO-NUNC!" 
+しっぱいした!	¡Ha fallado!	It failed!
+ Shazam!	 Shazam!	 Shazam!
+モンスター	monstruo	monster
+を とりのぞいた!	: ¡eliminado!	removed!
+こうかが ない!	¡No hace efecto!	No effect!
+!	!	!
+ふしぎな まりょくを まわりに かんじた	Notas a tu alrededor un poder misterioso	You feel a strange magic power around you
+へんな じゅもんを きいた,そのじゅもんとは	Oyes un conjuro extraño. El conjuro es:	You hear strange words. The words are:
+"TURIS-SCIENTIA-MAGNOPERE"	"TURIS-SCIENTIA-MAGNOPERE"	"TURIS-SCIENTIA-MAGNOPERE"
+しるしには こう かいてある:	En la señal pone:	The sign says:
+"FORTES FORTUNA ADIUVAT!"	"FORTES FORTUNA ADIUVAT!"	"FORTES FORTUNA ADIUVAT!"
+きねんひには こう かいてある:	En el monumento pone:	The monument says:
+"わたしの なまえは OZYMANDIAS	"Me llamo OZYMANDIAS,	"My name is OZYMANDIAS,
+おうさまのなかで もっともえらい おうだ:	el más grande de los reyes:	king of kings:
+わたしの やりとげた しごとを ちゅうもくせよ"	contemplad mis obras"	look on my works"
+まわりに いような ふんいきを かんじた	Notas algo raro alrededor	You feel something strange around you
+"ULTIMA THULE!"	"ULTIMA THULE!"	"ULTIMA THULE!"
+そらが くらくなり	El cielo se oscurece	The sky grows dark
+まりょくに よって つつまれた!	¡y te envuelve la magia!	and magic surrounds you!
+"OMNIA MUTANTUR!"	"OMNIA MUTANTUR!"	"OMNIA MUTANTUR!"
+"さらに ひがし に すすめ!"	"¡Sigue más al este!"	"Go east, and further east!"
+はかいしには こう かいてある:	En la lápida pone:	The gravestone says:
+"VAE VICTIS"	"VAE VICTIS"	"VAE VICTIS"
+を みつけた!	: ¡lo has encontrado!	found!
+ポイント	puntos	points
+を えた	: ganados	gained
+copper 	cobre 	copper 
+silver 	plata 	silver 
+ gold!	 ¡oro!	 gold!
+        の 	        の 	        's 
+コイン	monedas	coins
+これで 1つ やくめを はたした!	¡Con esto has cumplido una misión!	With this you have fulfilled one quest!
+checkers	checkers	checkers
+whitepen	whitepen	whitepen
+ じゅんびする 	 Preparar 	 Ready 
+ ぶき : 	 Arma: 	 Weapon: 
+ぼうぐ: 	Armadura: 	Armour: 
+ まほう : 	 Hechizo: 	 Spell: 
+じゅんびする	Preparar	Ready
+W)ぶき A)ぼうぐ S)まほう	W) Arma A) Armadura S) Hechizo	W)eapon A)rmour S)pell
+なにも じゅんび しない	No preparas nada	You ready nothing
+Hits:	Vida:	Hits:
+Food:	Comida:	Food:
+Exp.:	Experiencia:	Exp.:
+Coin:	Dinero:	Coin:
+うで	brazos (sin arma)	arms (no weapon)
+ダガー	daga	dagger
+メイス	maza	mace
+アックス	hacha	axe
+ロープ&スパイクス	cuerda y clavos	rope & spikes
+ソード	espada	sword
+グレートソード	mandoble	great sword
+ボウ&アロー	arco y flechas	bow & arrows
+アミュレット	amuleto	amulet
+ワンド	varita	wand
+スタッフ	bastón	staff
+トライアングル	triángulo	triangle
+ピストル	pistola	pistol
+ライトソード	espada de luz	light sword
+フェザー	fáser	phazor
+ブラスター	bláster	blaster
+にんげん	humano	human
+エルフ	elfo	elf
+ドワーフ	enano	dwarf
+ホビット	hobbit	hobbit
+せんし	guerrero	fighter
+そうりょ	clérigo	cleric
+まじゅつし	mago	wizard
+とうぞく	ladrón	thief
+ヒットポイント:	Puntos de vida:	Hit points:
+つよさ	Fuerza	Strength
+すばやさ	Agilidad	Agility
+たいりょく	Aguante	Stamina
+みりょく	Carisma	Charisma
+かしこさ	Sabiduría	Wisdom
+ちりょく	Inteligencia	Intelligence
+Prayer	Rezo	Prayer
+Open	Abrir	Open
+Unlock	Descerrajar	Unlock
+Magic Missile	Proyectil mágico	Magic Missile
+Steal	Robar	Steal
+Ladder Down	Escalera abajo	Ladder Down
+Ladder Up	Escalera arriba	Ladder Up
+Blink	Traslado	Blink
+Create	Crear	Create
+Destroy	Destruir	Destroy
+Kill	Matar	Kill
+はだ	piel (sin armadura)	skin (no armour)
+レザー	cuero	leather
+チェーン	malla	chain
+プレート	placas	plate
+うちゅうふく	traje espacial	vacuum suit
+リフレクトスーツ	traje reflectante	reflect suit
+あし	a pie	on foot
+うま	caballo	horse
+カート	carro	cart
+いかだ	balsa	raft
+フリゲート	fragata	frigate
+エアーカー	aeromóvil	aircar
+シャトル	lanzadera	shuttle
+タイムマシン	máquina del tiempo	time machine
+あかの いし	gema roja	red gem
+みどりの いし	gema verde	green gem
+あおの いし	gema azul	blue gem
+しろの いし	gema blanca	white gem
+ネスクリーチャー	criatura del lago Ness	Ness creature
+ジャイアントスクイッド	calamar gigante	giant squid
+ドラゴンタートル	tortuga dragón	dragon turtle
+パイレーツ	barco pirata	pirate ship
+フード	encapuchado	hood
+ベアー	oso	bear
+ヒドゥンアーチャー	arquero oculto	hidden archer
+ダークナイト	caballero oscuro	dark knight
+イドルトレント	ent maligno	evil trent
+シーフ	ladrón	thief
+オーク	orco	orc
+ナイト	caballero	knight
+ネクロマンサー	nigromante	necromancer
+イビルレンジャー	montaraz maligno	evil ranger
+ワンダーリングウォーロック	brujo errante	wandering warlock
+"POTENTIS-LAUDIS!"	"POTENTIS-LAUDIS!"	"POTENTIS-LAUDIS!"
+"APERTUS!"	"APERTUS!"	"APERTUS!"
+"PECUNIA!"	"PECUNIA!"	"PECUNIA!"
+"VASTO!"	"VASTO!"	"VASTO!"
+"NUDO!"	"NUDO!"	"NUDO!"
+"INFERUS!"	"INFERUS!"	"INFERUS!"
+"ASCENDO!"	"ASCENDO!"	"ASCENDO!"
+"DUCIS-EDUCO!"	"DUCIS-EDUCO!"	"DUCIS-EDUCO!"
+"STRUXI!"	"STRUXI!"	"STRUXI!"
+"DELIO!"	"DELIO!"	"DELIO!"
+"INTERFICIO!"	"INTERFICIO!"	"INTERFICIO!"
+Britian	Britian	Britian
+Moon	Luna	Moon
+Fawn	Cervatillo	Fawn
+Paws	Zarpas	Paws
+Montor	Montor	Montor
+Yew	Tejo	Yew
+Tune	Melodía	Tune
+Grey	Gris	Grey
+Arnold	Arnold	Arnold
+Linda	Linda	Linda
+Helen	Helen	Helen
+Owen	Owen	Owen
+John	John	John
+Gerry	Gerry	Gerry
+Wolf	Lobo	Wolf
+The Snake	La Serpiente	The Snake
+Nassau	Nassau	Nassau
+Clear Lagoon	Laguna Clara	Clear Lagoon
+Stout	Robusto	Stout
+Gauntlet	Guantelete	Gauntlet
+Imagination	Imaginación	Imagination
+Ponder	Meditar	Ponder
+Wealth	Riqueza	Wealth
+Poor	Pobre	Poor
+Gorlab	Gorlab	Gorlab
+Dextron	Dextron	Dextron
+Magic	Magia	Magic
+Wheeler	Wheeler	Wheeler
+Bulldozer	Excavadora	Bulldozer
+The Brother	El Hermano	The Brother
+Turtle	Tortuga	Turtle
+Lost Friends	Amigos Perdidos	Lost Friends
+Lord British	Lord British	Lord British
+the Lost King	el Rey Perdido	the Lost King
+Barataria	Barataria	Barataria
+Rondorin	Rondorin	Rondorin
+Olympus	Olimpo	Olympus
+The Black Dragon	El Dragón Negro	The Black Dragon
+The White Dragon	El Dragón Blanco	The White Dragon
+Shamino	Shamino	Shamino
+Protection	Protección	Protection
+Knowledge	Conocimiento	Knowledge
+Argonauts	Los Argonautas	Argonauts
+Ozymandias	Ozymandias	Ozymandias
+The Sign Post	El Monumento	The Sign Post
+Southern Sign Post	El Monumento del Sur	Southern Sign Post
+Eastern Sign Post	El Monumento del Este	Eastern Sign Post
+Grave of Lost Soul	La Tumba del Alma Perdida	Grave of Lost Soul
+Unholy Hole	El Hoyo Impío	Unholy Hole
+Perinia	Perinia	Perinia
+Mines of Mt. Drash	Las Minas del Monte Drash	Mines of Mt. Drash
+Gate to Hell	La Puerta del Infierno	Gate to Hell
+Lost Caverns	Las Cavernas Perdidas	Lost Caverns
+Doubt	Duda	Doubt
+Mines of Mt.Drash II	Las Minas del Monte Drash II	Mines of Mt.Drash II
+Death's Awakening	El Despertar de la Muerte	Death's Awakening
+Savage Place	El Lugar Salvaje	Savage Place
+Scorpion Hole	El Hoyo del Escorpión	Scorpion Hole
+Advari's Hole	El Hoyo de Advari	Advari's Hole
+Dead Warrior's Fight	La Lucha del Guerrero Muerto	Dead Warrior's Fight
+Horror of Harpies	El Horror de las Arpías	Horror of Harpies
+Labyrinth	El Laberinto	Labyrinth
+Where Hercules Died	Donde Murió Hércules	Where Hercules Died
+Horror of Harpies II	El Horror de las Arpías II	Horror of Harpies II
+Gorgon Hole	El Hoyo de la Gorgona	Gorgon Hole
+Tramp of Doom	El Vagabundo de la Perdición	Tramp of Doom
+Viper's Pit	El Foso de la Víbora	Viper's Pit
+Long Death	La Muerte Lenta	Long Death
+The End...	El Fin...	The End...
+Viper's Pit II	El Foso de la Víbora II	Viper's Pit II
+Slow Death	La Muerte Pausada	Slow Death
+Guild of Death	El Gremio de la Muerte	Guild of Death
+Metal Twister	El Retorcedor de Metal	Metal Twister
+Troll's Hole	El Hoyo del Trol	Troll's Hole
+Skull Smasher	El Aplastacráneos	Skull Smasher
+Spine Breaker	El Rompeespinazos	Spine Breaker
+Doom	Perdición	Doom
+Dead Cat's Life	La Vida del Gato Muerto	Dead Cat's Life
+Morbid Adventure	La Aventura Morbosa	Morbid Adventure
+Free Death Hole	El Hoyo de la Muerte Gratis	Free Death Hole
+Dead Man's Walk	El Paseo del Muerto	Dead Man's Walk
+Dead Cat's Life II	La Vida del Gato Muerto II	Dead Cat's Life II
+Hole to Hades	El Hoyo al Hades	Hole to Hades
+ロード ブリティッシュ	Lord British	Lord British
+りょうしゅ	del señor feudal	the feudal lords
+だれも しらない あんこく	de la oscuridad desconocida	the dark unknown
+きょうい と ぜつぼう	del peligro y la desesperación	danger and despair
+    Julia	    Julia	    Julia
+Cassandra	Cassandra	Cassandra
+   Marsha	   Marsha	   Marsha
+    Donna	    Donna	    Donna
+  Kristen	  Kristen	  Kristen
+     Beth	     Beth	     Beth
+     Lori	     Lori	     Lori
+   Dianne	   Dianne	   Dianne
+うみには はいれない!	¡No se puede entrar en el mar!	You can't go into the sea!
+やまには はいれない!	¡No se puede entrar en las montañas!	You can't go into the mountains!
+エアーカーは もりを つうかできない!	¡El aeromóvil no puede cruzar el bosque!	The aircar can't cross woods!
+フリゲートは すいじょう せんよう!	¡La fragata solo va por el agua!	The frigate only goes on water!
+いかだは すいじょう せんよう!	¡La balsa solo va por el agua!	The raft only goes on water!
+に ぶつかった!	: ¡has chocado!	: you bumped into it!
+うごけない!	¡No puedes moverte!	You can't move!
+West	Oeste	West
+East	Este	East
+North	Norte	North
+South	Sur	South
+レンジャー	montaraz	ranger
+スケルトン	esqueleto	skeleton
+ジャイアントラット	rata gigante	giant rat
+バット	murciélago	bat
+スパイダー	araña	spider
+バーパー	víbora	viper
+サイクロポス	cíclope	cyclops
+ジェラティナスキューブ	cubo gelatinoso	gelatinous cube
+エティン	ettin	ettin
+たからばこ	cofre	treasure chest
+リザードマン	hombre lagarto	lizard man
+ミノタウロス	minotauro	minotaur
+キャリオンクーパー	reptador de carroña	carrion creeper
+タングラー	enredador	tangler
+グレムリン	gremlin	gremlin
+ワンダリングアイズ	ojos errantes	wandering eyes
+レイス	espectro	wraith
+リッチ	lich	lich
+インビジブルシーカー	acechador invisible	invisible seeker
+マインドウィッパー	azotamentes	mind whipper
+ゾーン	zorn	zorn
+デーモン	demonio	daemon
+バルロン	balrón	balron
+ More 	 Más 	 More 
+ステータス	Estado	Status
+ しょじひん  いちらん 	 Lista de lo que llevas 	 Inventory 
+プレーヤー: 	Jugador: 	Player: 
+レベル: 	Nivel: 	Level: 
+ オトコ 	 Hombre 	 Male 
+ おんな 	 Mujer 	 Female 
+Copper pence....	Peniques de cobre....	Copper pence....
+Silver picses...	Piezas de plata...	Silver picses...
+Gold crowns.....	Coronas de oro.....	Gold crowns.....
+げきついした うちゅうせん..	Naves derribadas..	Spaceships shot down..
+スペースキー 	La barra espaciadora 	The space bar 
+を おしてください:	: púlsala:	: press it:
+tcd.bin	tcd.bin	tcd.bin
+O	O (exterior)	O (outside)
+で こうげき	: al ataque	: attack
+のる?	¿Subir?	Board?
+まほう -- こうかが ない!	Hechizo... ¡no hace efecto!	Magic -- no effect!
+すてる	Soltar	Drop
+-(P)おかね,(W)ぶき	-(P) dinero, (W) arma	-(P)ence, (W)eapon
+-(A)ぼうぐ:	-(A) armadura:	-(A)rmour:
+なにも しなかった	No has hecho nada	You did nothing
+はいる?	¿Entrar?	Enter?
+しゃげき?	¿Disparar?	Fire?
+とる	Coger	Get
+ なに	 ¿el qué?	 what
+のぼり,くだり?	¿Subir, bajar?	Climb, descend?
+ほぞん - ここでは できない!	Guardar: ¡aquí no se puede!	Save - not here!
+ぬすむ 	Robar 	Steal 
+ - ここには なにも ない!	 - ¡aquí no hay nada!	 - there is nothing here!
+とりひき・はなしを する?(fatal)	¿Comerciar, hablar? (fatal)	Transact, talk? (fatal)
+あける	Abrir	Open
+fatal in unlock.	error grave al abrir.	fatal in unlock.
+おりる?	¿Bajar?	Get off?
+うった!	¡Vendido!	Sold!
+まいど ありがとうございます	Gracias, como siempre	Thank you, as always
+かった!	¡Comprado!	Bought!
+またの ごりようを おまちしています	Esperamos verte otra vez	We look forward to seeing you again
+すこし おかねが たりないようだ!	¡Parece que te falta algo de dinero!	You seem to be a little short of money!
+おもしろい ことを おしえて やろう	Te voy a contar algo interesante	I'll tell you something interesting
+おまえは ゆうわくされたのだ!	¡Te han seducido!	You have been seduced!
+ながい ながい よるが あけたとき	Cuando acabe la larga, larga noche	When the long, long night is over
+もどることが できるだろう	podrás volver	you will be able to go back
+うちゅうりょこうを しっているか?	¿Sabes algo de los viajes espaciales?	Do you know about space travel?
+うちゅうに とびだって	Hay que salir al espacio	You must fly out into space
+20き いじょうの てきを	y derribar 20 enemigos	and destroy at least 20
+たおさなければ ならない!	¡o más!	enemies!
+あそんでいる やつに ちゅういしろ!	¡Cuidado con los que andan por ahí de juerga!	Beware of those who idle about!
+プリンセス	princesa	princess
+を さがし たすけなさい	: búscala y sálvala	: find her and save her
+とても やくに たつものを	Te puede dar algo	She can give you
+もらうことが できる	muy útil	something very useful
+それが 8つめの 	Es el octavo 	It is the eighth 
+アイテム	objeto	item
+だ!	!	!
+すぐに もどるのだ!	¡Vuelve enseguida!	Go back at once!
+おまえの しめいは じゃあくの	Tu misión es destruir	Your mission is to destroy
+いしを はかいすることだ!	¡la gema del mal!	the evil gem!
+おおくの みずうみや ぬまには	Dicen que en muchos lagos	They say that in many lakes
+おおくの ちからが あると いう!	¡y pantanos hay mucho poder!	and swamps there is great power!
+うちゅうせんに のったとき	Cuando vayas en la nave espacial,	When you are in the spaceship,
+その 	esa 	its 
+スピード	velocidad	speed
+を かえる ほうほうが	se puede cambiar	there is a way
+あるそうだ?!	de alguna manera, ¿¡sabes!?	to change it, they say?!
+おまえも ためして みるがよい!	¡Pruébalo tú también!	You should try it too!
+せんねん いじょう むかし まどうしの	Hace más de mil años, el mago	More than a thousand years ago the wizard
+モンデイン	Mondain	Mondain
+が じゃあくの いしを	creó la gema del mal.	made the evil gem.
+つくったが,それが 	Es la fuente 	It is the source 
+の ちからの もとであり それを	de su poder: mientras no	of his power, and unless
+こわさないと 	la rompas, 	you break it, 
+を たおせないぞ	no podrás vencerlo	you cannot defeat him
+--Ultima--	--Ultima--	--Ultima--
+の ぼうけんは	: la aventura consiste	: the adventure is
+いろいろな ところを めぐることに よって	en recorrer muchos sitios	about travelling to many places
+を みつけなければ いけない	y encontrar la máquina	and finding the machine
+このを みつけることが できれば	Si la encuentras,	If you can find it,
+じくうを こえた くうかんに いけるだろう	podrás cruzar el tiempo y el espacio	you can cross time and space
+そして	Y entonces,	And then
+を やっつけるのだ!!!	: ¡¡¡acaba con él!!!	: defeat him!!!
+ちょっと おかねが たりないようだ!	¡Parece que te falta un poco de dinero!	You seem to be a bit short of money!
+もっとおかねを かせいで やってきなさい	Gana algo más y vuelve	Earn some more and come back
+Tavern keeperは いった:	El tabernero dice:	The tavern keeper says:
+ここでは つめたいのを だすよ!	¡Aquí la servimos fría!	We serve it cold here!
+ビール	cerveza	beer
+を かった	: comprada	bought
+ここには もう おおざけのみが いない	Aquí ya no quedan grandes bebedores	There are no heavy drinkers here any more
+なにも しない	No haces nada	You do nothing
+うれる ぶきが なにも ない!	¡No tienes ningún arma que vender!	You have no weapons to sell!
+- 	- 	- 
+うれる ぼうぐが なにも ない!	¡No tienes ninguna armadura que vender!	You have no armour to sell!
+ - 	 - 	 - 
+まほうは うれない!	¡Aquí no se compran hechizos!	We don't buy spells!
+つかい ふるしの しょくりょうは おことわりだね!	¡No queremos comida de segunda mano!	No second-hand food, thank you!
+うれなかった	No lo has vendido	You didn't sell it
+しょくりょう 1	Comida: 1	Food: 1
+パック	paquete	pack
+で	por	for
+penceです	peniques	pence
+おきゃくさんは いったい	Cliente, ¿cuántos	Well, customer, how many
+なん	なん	なん
+パック 	paquete 	pack 
+かうのかね?	quieres comprar?	do you want?
+かわない	No compras	You don't buy
+かった	Comprado	Bought
+こちらでは ちゅうこは とりあつかって いません	Aquí no tratamos con vehículos usados	We don't deal in used vehicles here
+ほんじつは へいてん しました	Hoy hemos cerrado	We are closed today
+とりひき,はなしをする	Comerciar, hablar	Transact, talk
+だれも おまえとは はなさない!	¡Nadie quiere hablar contigo!	Nobody will talk to you!
+カウンター	al mostrador	to the counter
+まで どうぞ!	¡Pasa, por favor!	Please come up!
+-(B)かう,(S)うる:	-(B) comprar, (S) vender:	-(B)uy, (S)ell:
+(B)かう:	(B) comprar:	(B)uy:
+(S)うる:	(S) vender:	(S)ell:
+さあ いきなさい! そして	¡Vete ya! Y	Go forth! And
+ ジェラティナスキューブ 	 cubo gelatinoso 	 gelatinous cube 
+を たおせ!	: ¡véncelo!	: defeat it!
+ キャリオンクーパ 	 reptador de carroña 	 carrion creeper 
+     リッチ 	     lich 	     lich 
+    バルロン 	    balrón 	    balron 
+に いってほしいのだ!	: ¡quiero que vayas allí!	: I want you to go there!
+わが ねがいを かなえたら	Cuando cumplas mi deseo,	When you have granted my wish,
+また あうことに しよう!	¡volveremos a vernos!	let us meet again!
+そなたに れいが したいと おもう	Quiero darte las gracias:	I wish to thank you:
+ポイント 	puntos 	points 
+の つよさを あたえる	de fuerza para ti	of strength for you
+おおさまは いった:	El rey dice:	The king says:
+で たびを するためには	: para viajar en ella	: to travel in it
+4つの いしを あつめなければ いけない	hay que juntar las cuatro gemas	you must gather the four gems
+おおさまから あかの いしを もらいうけた!	¡El rey te ha dado la gema roja!	The king has given you the red gem!
+は じつに たいせつなものだ	: es de lo más importante	: it is truly precious
+かつために つかう ものだ	Se usa para ganar	It is used to win
+おおさまから みどりのいしを もらいうけた	El rey te ha dado la gema verde	The king has given you the green gem
+は じかんをこえるとくべつな	: te dará el vehículo	: she will give you the special
+のりものを 	especial 	vehicle 
+プレゼント	de regalo	as a present
+してくれるだろう	que cruza el tiempo	that crosses time
+おおさまから あおの いしを もらいうけた!	¡El rey te ha dado la gema azul!	The king has given you the blue gem!
+わたしの ちょぞうこから 9つの ものを	De mis almacenes puedes llevarte	You may take nine things
+とってもよい! ただし9つ だけだ!	¡nueve cosas! ¡Pero solo nueve!	from my stores! But only nine!
+おおさまから しろの いしを もらいうけた!	¡El rey te ha dado la gema blanca!	The king has given you the white gem!
+おお!	¡Oh,	Oh,
+よ	, ...	, ...
+わが ねがいを ききとどけてくれたようだな	Veo que has cumplido mi deseo	I see you have granted my wish
+おおさまに はなしかける	Le hablas al rey	You speak to the king
+おおさまは あちらに いらっしゃいます!	¡El rey está allí!	The king is over there!
+おおさまは もうしでを ことわった!	¡El rey no quiere escucharte!	The king refuses to hear you!
+(A)ちりょうを うけに きたのか?	(A) ¿Vienes a que te curen?	(A) Have you come to be healed?
+(B)わがねがいを ききとどけに	(B) ¿O a cumplir	(B) Or to grant
+   きたのか?	   mi deseo?	   my wish?
+ちりょう	Curarse	Healing
+いくら はらうのか?	¿Cuánto pagas?	How much will you pay?
+はらわない	No pagas	You don't pay
+そんなに もっていない!	¡No tienes tanto!	You don't have that much!
+では その みかえりとして	Pues a cambio	Then in return
+だけの 	en total, 	of 
+ヒットポイント	puntos de vida	hit points
+を あたえる	: te los doy	I give you
+そなたは わがねがいを まだ	Todavía no has	You have not yet
+かなえて いない,きけんな たび	cumplido mi deseo. El viaje es	granted my wish. It is a perilous
+だが きをつけて いくがよい!	peligroso: ¡ve con cuidado!	journey, but go with care!
+そうか...	Ya veo...	I see...
+Ok!	¡Vale!	Ok!
+Shazam!	Shazam!	Shazam!
+いくら?: 	¿Cuánto?: 	How much?: 
+はらわない!	¡No pagas!	You don't pay!
+そんなに おかねを もっていない!	¡No tienes tanto dinero!	You don't have that much money!
+Alakazot!	Alakazot!	Alakazot!
+ すてる 	 Soltar 	 Drop 
+どのぶき?: 	¿Qué arma?: 	Which weapon?: 
+none	ninguna	none
+どの ぼうぐ?: 	¿Qué armadura?: 	Which armour?: 
+みつかって しまった!	¡Te han visto!	You were caught!
+を てに いれた!	: ¡ya es tuyo!	: it is yours!
+しょくりょうを てにいれた!	¡Has conseguido comida!	You got some food!
+この しょくりょうだ!	raciones de comida	of food
+を みつけた	: lo has encontrado	found
+ なに?	 ¿Qué?	 What?
+かぎが ない!!	¡¡No tienes la llave!!	You have no key!!
+かぎが ちがう!!	¡¡No es esta la llave!!	It is the wrong key!!
+ドア	La puerta	The door
+が ひらいた!	: ¡se ha abierto!	: it opened!
+はずした!	¡Has fallado!	You missed!
+おうさま	Al rey	The king
+えいへい	A un guardia	A guard
+しょうにん	A un mercader	A merchant
+ぎんゆうしじん	Al bardo	The bard
+どうけし	Al bufón	The jester
+じゅちゅう	A la moza	The wench
+あそびにん	Al juerguista	The playboy
+に あたった!	: ¡le has dado!	: you hit!
+やっつけた!	¡Vencido!	Defeated!
+かぎを みつけた!	¡Has encontrado la llave!	You found the key!
+おうさまの きょかを とっていない	No tienes permiso del rey	You don't have the king's leave
+だめだ!! だめだ!!	¡¡No!! ¡¡No!!	No!! No!!
+ - ここには ない!	 - ¡aquí no hay!	 - not here!
+いおろに なにか ぬすまれた!	¡Iolo te ha robado algo!	Iolo has stolen something from you!
+どうけしに なにかを ぬすまれた!	¡El bufón te ha robado algo!	The jester has stolen something from you!
+ぎんゆうしじんの 	El bardo 	The bard 
+イオロ	Iolo	Iolo
+が	:	が
+うたを うたっている......	canta una canción......	is singing a song......
+Ho eyoh he hum!	Ho eyoh he hum!	Ho eyoh he hum!
+どうけしの 	El bufón 	The jester 
+グウィノ 	Gwino 	Gwino 
+が いった:	dice:	says:
+「わたしは かぎを もっている!」	«¡Yo tengo la llave!»	"I have the key!"
+えいへいの こうげき!	¡Te ataca un guardia!	A guard attacks!
+あたった!!	¡¡Te ha dado!!	Hit!!
+Scooter's Super Duper	Scooter, el superestupendo	Scooter's Super Duper
+Transport, Inc.	Transportes, S. A.	Transport, Inc.
+Quality Transport Ltd.	Transportes de Calidad, S. L.	Quality Transport Ltd.
+O.K.New and Used Transport	O. K., transportes nuevos y usados	O.K.New and Used Transport
+Sly Sam's Transportation	Transportes Sam el Astuto,	Sly Sam's Transportation
+Specialists	especialistas	Specialists
+The Armour Shop of	La tienda de armaduras de	The Armour Shop of
+Lord Eldric D'Charbonneux	lord Eldric D'Charbonneux	Lord Eldric D'Charbonneux
+Max's Armoury	La armería de Max	Max's Armoury
+The Iron Fist	El Puño de Hierro	The Iron Fist
+The Hammer -n- Anvil	El Martillo y el Yunque	The Hammer -n- Anvil
+Defense Specialties	Especialidades defensivas,	Defense Specialties
+Unlimited	sin límites	Unlimited
+Custom Armor Works	Armaduras a medida	Custom Armor Works
+The Weapon Shop of	La tienda de armas de	The Weapon Shop of
+The Tempered Steel	El Acero Templado	The Tempered Steel
+The Razor's Edge	El Filo de la Navaja	The Razor's Edge
+Cold Steel Creations	Creaciones en Acero Frío	Cold Steel Creations
+The Bloody Blade	La Hoja Sangrienta	The Bloody Blade
+The Duelo Shop	La Tienda del Duelo	The Duelo Shop
+Weaponry Supply	Suministros de armas	Weaponry Supply
+Mad Chad's Magic Shoppe	La tienda de magia de Chad el Loco	Mad Chad's Magic Shoppe
+Mystic Melinda's	Casa de Melinda la Mística	Mystic Melinda's
+Words of Power	Palabras de Poder	Words of Power
+Psychic Sam's Magical	El emporio mágico	Psychic Sam's Magical
+Emporium	de Sam el Vidente	Emporium
+The Unleashed Spell	El Hechizo Desatado	The Unleashed Spell
+Li'l Karelia's Finnish	La tienda finlandesa	Li'l Karelia's Finnish
+Grocery	de la pequeña Karelia	Grocery
+Adventurer's Supply Post	El puesto del aventurero	Adventurer's Supply Post
+The Brown Bag	La Bolsa Marrón	The Brown Bag
+Fresh Food Marketplace	El mercado de comida fresca	Fresh Food Marketplace
+Rations Unlimited	Raciones sin límite	Rations Unlimited
+Fastest Freshest Food	La comida más rápida y fresca	Fastest Freshest Food
+Exploration Provisioners	Provisiones para exploradores	Exploration Provisioners
+Pub de Varg	Pub de Varg	Pub de Varg
+Ye Olde Local Pub	La vieja taberna del lugar	Ye Olde Local Pub
+Dr. Cat's Lair	La guarida del Dr. Cat	Dr. Cat's Lair
+Teaser's House	La casa de Teaser	Teaser's House
+Mary's Midway	La feria de Mary	Mary's Midway
+Kurtstable's Korner	El rincón de Kurtstable	Kurtstable's Korner
+Dav's House-o-Suds	La casa de la espuma de Dav	Dav's House-o-Suds
+となりの くにの 	Del país vecino: 	Of the neighbouring land: 
+を	を	を
+たすけることが できた	has podido salvarla	you were able to save her
+の なまえは	: se llama	: her name is
+という 	, que así se llama 	, so she is called 
+ は	 :	 は
+500の	500	500
+や おかねや	, dinero	, money
+けいけんちを ふやして くれた!!	¡¡y experiencia te ha dado!!	and experience she gave you!!
+さらに 	Además, 	What is more, 
+は こういった	dice así:	says this:
+「	«	"
+を 	を 	を 
+プレゼント 	de regalo 	as a present 
+します!!	: ¡¡para ti!!	: for you!!
+ほくせいの ほうがくに いきなさい」	Ve hacia el noroeste»	Go to the north-west"
+すすめない!	¡No puedes pasar!	You can't go that way!
+はいる	Entrar	Enter
+はいぱーじゃんぷ?	¿Salto al hiperespacio?	Hyperjump?
+ここでは できない!	¡Aquí no se puede!	Not here!
+:ふるい ひつぎ	: un ataúd viejo	: an old coffin
+ここに ない	Aquí no hay	Not here
+ふるい ひつぎが ある	Hay un ataúd viejo	There is an old coffin
+たからばこが ある	Hay un cofre	There is a treasure chest
+ミミック	mimético	mimic
+ North 	 Norte 	 North 
+ South 	 Sur 	 South 
+ East  	 Este  	 East  
+ West  	 Oeste  	 West  
+ Level    	 Nivel    	 Level    
+Turn around	Media vuelta	Turn around
+Turn left	A la izquierda	Turn left
+Turn right	A la derecha	Turn right
+Forward	Adelante	Forward
+ - すすめない!	 - ¡no puedes pasar!	 - you can't go on!
+level 	nivel 	level 
+に のぼった	: has subido	: you climbed
+をかいふくした	: recuperados	recovered
+に おりた	: has bajado	: you went down
+の こうげき!	: ¡te ataca!	attacks!
+ぼうぐ が こわれた!	¡Se te ha roto la armadura!	Your armour is broken!
+ぐれむりんが なにかを ぬすんだ!	¡Un gremlin te ha robado algo!	A gremlin stole something!
+しんり こうげき!	¡Un ataque a la mente!	A psychic attack!
+を ぬすんだ	: te lo ha robado	stole
+あたった!	¡Te ha dado!	Hit!
+を はかいした!	: ¡destruido!	: destroyed!
+こうげき できない	No puedes atacar	You can't attack
+さがしてみ	Has buscado	You searched
+たら	y...	and...
+かくし	oculta	hidden
+が みつかった!	: ¡la has encontrado!	: you found it!
+ても なにも ない	y no hay nada	and there is nothing
+:たからばこ	: el cofre	: the chest
+ - ここにはない!	 - ¡aquí no hay!	 - not here!
+わなに かかった!	¡Has caído en la trampa!	You fell into a trap!
+ひらいた!	¡Se ha abierto!	It opened!
+ふるい ひつぎ	El ataúd viejo	The old coffin
+はしごが あらわれた!	¡Ha aparecido una escalera!	A ladder appeared!
+いどうした!	¡Te has trasladado!	You moved!
+まほうの かべが あらわれた!	¡Ha aparecido un muro mágico!	A magic wall appeared!
+まほうの かべが きえた!	¡El muro mágico ha desaparecido!	The magic wall disappeared!
+しっぱい!	¡Fallo!	Failed!
+Counter-Clockwise	Contra las agujas del reloj	Counter-Clockwise
+Clockwise	Como las agujas del reloj	Clockwise
+Thrust	Empuje	Thrust
+Retro	Freno	Retro
+Left	Izquierda	Left
+Right	Derecha	Right
+Climb	Arriba	Climb
+Dive	Abajo	Dive
+S	S (espacio)	S (space)
+なんだって?	¿Qué dices?	What did you say?
+がめんきりかえ	Cambiar de vista	Change view
+がめんきりかえはできない	No se puede cambiar de vista	You can't change view
+ねんりょうがない!	¡No hay combustible!	No fuel!
+てきを ぜんぶ やっつけよ!	¡Acaba con todos los enemigos!	Defeat all the enemies!
+じょうほう・ちょうさ	Información, mirar	Inform, search
+セクター ちょうさ ちず:	Mapa de los sectores:	Sector survey map:
+ねんりょうが ない!	¡No hay combustible!	No fuel!
+ねんりょうが なくなった!!	¡¡Se ha acabado el combustible!!	You have run out of fuel!!
+このまま ひょうりゅうするのだろうか?	¿Vas a quedarte a la deriva?	Will you drift on like this?
+あぶない ぶつかった!	¡Cuidado, has chocado!	Look out, you crashed!
+シールドが なくなって しまった	Te has quedado sin escudo	Your shield is gone
+こうげき?	¿Atacar?	Attack?
+まほう?	¿Hechizo?	Magic?
+のぼる?	¿Subir?	Climb?
+ほぞん ー ここでは できない!	Guardar: ¡aquí no se puede!	Save - not here!
+じゅんび?	¿Preparar?	Ready?
+とりひきを する?	¿Comerciar?	Transact?
+center	centro	center
+ハイパージャンプ	Salto al hiperespacio	Hyperjump
+しょうめんがめん からしか できない	Solo se puede desde la vista de frente	Only from the front view
+.	.	.
+こうそくだ!!	¡¡A toda velocidad!!	Light speed!!
+ かんりょう! 	 ¡Hecho! 	 Done! 
+スペースエースの しょうごうを えた!	¡Eres un as del espacio!	You are now a space ace!
+しゃげき!	¡Fuego!	Fire!
+ねんりょうが たりない!	¡Falta combustible!	Not enough fuel!
+すでに スペースエースを えている!	¡Ya eres un as del espacio!	You are already a space ace!
+ふねは もえつきて しまった!	¡La nave se ha quemado!	The ship has burnt up!
+ちゃくりく せいこう!!!	¡¡¡Has aterrizado bien!!!	Successful landing!!!
+ちじょうに おりられるのは シャトル!	¡A tierra solo puede bajar la lanzadera!	Only the shuttle can land!
+てきの こうげきだ!!	¡¡Ataca el enemigo!!	The enemy attacks!!
+シールドが なくなってしまった!	¡Te has quedado sin escudo!	Your shield is gone!
+あぶない! ぶつかった!!	¡Cuidado! ¡¡Has chocado!!	Look out! You crashed!!
+left	izquierda	left
+right	derecha	right
+top	arriba	top
+bottom	abajo	bottom
+ドッキングせいこう! きちに ついた	¡Has atracado! Estás en la base	Docked! You are at the base
+ドアの そとは しんくうだ!	¡Al otro lado de la puerta está el vacío!	Outside the door is a vacuum!
+ねんりょうほきゅうに 500penceいる	Repostar cuesta 500 peniques	Refuelling costs 500 pence
+いどうキーで ふねを えらべ:	Elige la nave con las flechas:	Choose a ship with the arrow keys:
+その ポートは つかえない!	¡Ese puerto no se puede usar!	You can't use that port!
+にじょうせん!!	¡¡Embarcando!!	Boarding!!
+ゲームの おんがくを	La música del juego	The game music
+りりくした!	¡Has despegado!	Lift-off!
+msxfight.bin	msxfight.bin	msxfight.bin
+msxspace.bin	msxspace.bin	msxspace.bin
+Shld:	Escudo:	Shld:
+Fuel:	Combustible:	Fuel:
+スペースキー を おしてください:	Pulsa la barra espaciadora:	Press the space bar:
+けんめいさ	Sabiduría	Wisdom
+Lord Britishの しろ	El castillo de Lord British	Castle of Lord British
+the Lost Kingの しろ	El castillo del Rey Perdido	Castle of the Lost King
+Baratariaの しろ	El castillo de Barataria	Castle of Barataria
+Rondorinの しろ	El castillo de Rondorin	Castle of Rondorin
+Olympusの しろ	El castillo del Olimpo	Castle of Olympus
+The Black Dragonの しろ	El castillo del Dragón Negro	Castle of the Black Dragon
+The White Dragonの しろ	El castillo del Dragón Blanco	Castle of the White Dragon
+Shaminoの しろ	El castillo de Shamino	Castle of Shamino
+Protectionの ピラーズ	Los Pilares de la Protección	Pillars of Protection
+Knowledgeの タワー	La Torre del Conocimiento	Tower of Knowledge
+the Argonautsの ピラーズ	Los Pilares de los Argonautas	Pillars of the Argonauts
+Ozymandiasの ピラーズ	Los Pilares de Ozymandias	Pillars of Ozymandias
+みなみの サインポスト	El Monumento del Sur	Southern Sign Post
+ひがしの サインポスト	El Monumento del Este	Eastern Sign Post
+the Lost Soulの きねんひ	El monumento del Alma Perdida	Monument of the Lost Soul
+The Unholyの ホール	El Hoyo Impío	The Unholy Hole
+Periniaの ダンジョン	La mazmorra de Perinia	Dungeon of Perinia
+Montorの ダンジョン	La mazmorra de Montor	Dungeon of Montor
+Mt. Drash こうざん	La mina del Monte Drash	Mines of Mt. Drash
+モンデインの じごくへの もん	La puerta de Mondain al infierno	Mondain's Gate to Hell
+The Lost Caverns	Las Cavernas Perdidas	The Lost Caverns
+Doubtの ダンジョン	La mazmorra de la Duda	Dungeon of Doubt
+The Mines of Mt. Drash II	Las Minas del Monte Drash II	The Mines of Mt. Drash II
+The Savage Place	El Lugar Salvaje	The Savage Place
+Scorpionの ホール	El Hoyo del Escorpión	Scorpion Hole
+Advari's ホール	El Hoyo de Advari	Advari's Hole
+The Dead Warrior's Fight	La Lucha del Guerrero Muerto	The Dead Warrior's Fight
+The Horror of the Harpies	El Horror de las Arpías	The Horror of the Harpies
+The Labyrinth	El Laberinto	The Labyrinth
+the Harpies IIの きょうふ	El Horror de las Arpías II	Horror of the Harpies II
+The Gorgonの ホ-ル	El Hoyo de la Gorgona	The Gorgon Hole
+The Tramp of Doom	El Vagabundo de la Perdición	The Tramp of Doom
+The Viper's Pit	El Foso de la Víbora	The Viper's Pit
+The Long Death	La Muerte Lenta	The Long Death
+The Viper's Pit II	El Foso de la Víbora II	The Viper's Pit II
+The Slow Death	La Muerte Pausada	The Slow Death
+The Guild of Death	El Gremio de la Muerte	The Guild of Death
+The Metal Twister	El Retorcedor de Metal	The Metal Twister
+The Troll'sの ホ-ル	El Hoyo del Trol	The Troll's Hole
+The Skull Smasher	El Aplastacráneos	The Skull Smasher
+The Spine Breaker	El Rompeespinazos	The Spine Breaker
+Doomの ダンジョン	La mazmorra de la Perdición	Dungeon of Doom
+The Morbid Adventure	La Aventura Morbosa	The Morbid Adventure
+Free Deathの ホ-ル	El Hoyo de la Muerte Gratis	Free Death Hole
+The Hole to Hades	El Hoyo al Hades	The Hole to Hades
+タカラバコ	cofre	treasure chest
+ おとこ 	 Hombre 	 Male 
+ぶつかった!	¡Has chocado!	You bumped into it!
+やけた! 	¡Te has quemado! 	You are burnt! 
+の ダメージ を うけた!	: ¡el daño que has recibido!	damage taken!
+モンデイン に あたった! 	¡Le has dado a Mondain! 	You hit Mondain! 
+の ダメージを あたえた!	: ¡el daño que le has hecho!	damage dealt!
+!:	!:	!:
+:	:	:
+せいこうした	Ha salido bien	It worked
+せいこうした!	¡Ha salido bien!	It worked!
+"INTERFICIO-NUNC!"	"INTERFICIO-NUNC!"	"INTERFICIO-NUNC!"
+モンデインを つよくして しまった!!	¡¡Has hecho más fuerte a Mondain!!	You made Mondain stronger!!
+まほうを つかいきった!!	¡¡No te quedan de ese hechizo!!	You have none of that spell left!!
+いしを とる	Coger la gema	Take the gem
+ ここには ない!	 ¡Aquí no está!	 It is not here!
+の ダメージ!	: ¡el daño!	damage!
+しかし、いしは はかいされた	Pero la gema está rota	But the gem has been destroyed
+モンデインの まじゅつの オーラが	Parece que el aura mágica de Mondain	Mondain's magic aura
+へっているようだ! もう すこしだ!	¡se debilita! ¡Falta poco!	seems to be fading! Nearly there!
+どうも モンデインが じゃあくの	Parece que Mondain está	It seems that Mondain
+いしを つくりあげている ようだ	terminando la gema del mal	is completing the evil gem
+しゃげきする?	¿Disparar?	Fire?
+ぬすむ..	Robar..	Steal..
+ここでは,ばかばかしい!!	¡¡Aquí es una tontería!!	That's silly here!!
+とりひきを する...	Comerciar...	Transact...
+モンデインが おうじない!!	¡¡Mondain no quiere!!	Mondain won't have it!!
+しんで しまった!	¡Has muerto!	You have died!
+モンデインに やられた!	¡Mondain ha podido contigo!	Mondain has beaten you!
+このよは やみに とざされた...	El mundo se hunde en las tinieblas...	The world is shut in darkness...
+M	M (Mondain)	M (Mondain)
+の ダメージ!!	: ¡¡el daño!!	damage!!
+モンデインの こうげき!	¡Mondain ataca!	Mondain attacks!
+モンデインが まほうを となえた!	¡Mondain lanza un hechizo!	Mondain casts a spell!
+magic missile!	¡proyectil mágico!	magic missile!
+mind blaster!	¡estallido mental!	mind blaster!
+あたった! ショックを うけた!	¡Te ha dado! ¡Menuda sacudida!	Hit! What a shock!
+psionic shock!	¡descarga psiónica!	psionic shock!
+ふしぎな うたごえが きこえる!	¡Se oye un canto extraño!	You hear strange singing!
+モンデインが しんだ!	¡Mondain ha muerto!	Mondain is dead!
+...ほんとう だろうか?	...¿será verdad?	...or is he?
+その のりものに のると、	Al subir al vehículo	When you board the craft
+4つの あなの うえの しるしを みつけた。	ves unas marcas encima de cuatro agujeros.	you find marks above four holes.
+R    G    B    W	R    G    B    W	R    G    B    W
+それぞれの あなにあう いしが ある!	¡Tienes una gema para cada agujero!	You have a gem to fit each hole!
+さらに 2つの はっけんを した。	Descubres dos cosas más.	You make two more discoveries.
+めのまえに 「はっしゃボタン」があって、	Delante hay un botón de lanzamiento	In front of you is a launch button,
+のりものには かぎが かかっている。	y el vehículo está cerrado con llave.	and the craft is locked.
+もはや ぜんしん あるのみだ!!	¡¡Ya solo se puede ir adelante!!	There is no way now but forward!!
+おおきな 「はっしゃボタン」を おすと、	Al pulsar el gran botón de lanzamiento,	When you press the big launch button,
+まえに なにやら コントロール スクリーンの	las luces de una especie de pantalla	the lights of some control screen
+あかりが ちらちらと つきはじめた。	de mandos empiezan a parpadear.	in front of you begin to flicker.
+のりものの エンジンが ものすごい	El motor hace vibrar el suelo	The engine makes the floor
+おとで ゆかを うならせている!!	¡¡con un ruido tremendo!!	roar with a tremendous noise!!
+その ちいさな のりものは、 ついに	El pequeño vehículo ha partido por fin	The little craft has at last
+ときの たびに しゅっぱつしたのだ!	¡en su viaje por el tiempo!	set out on its journey through time!
+そのご ほんの 2・3ぷんの あいだ、	Luego, durante dos o tres minutos,	Then, for just two or three minutes,
+ふしぎな まりょくのようなものを かんじた	notas una especie de poder misterioso	you feel something like a strange magic power
+...そして しばらくすると、	...Y al cabo de un rato,	...And after a while,
+じぶんの めのまえに	¿no tienes	isn't that Mondain
+モンデインが いるではないか!?	delante a Mondain!?	right before your eyes!?
+ここまで きたら たたかうしか ない!!	¡¡Llegados aquí, no queda más que luchar!!	Having come this far, you can only fight!!
+こううんを いのる!!!	¡¡¡Buena suerte!!!	Good luck!!!
+Original by Lord British	Original de Lord British	Original by Lord British
+Directed by Kunihiko Kagawa	Dirigido por Kunihiko Kagawa	Directed by Kunihiko Kagawa
+Coordinated by	Coordinado por	Coordinated by
+Koji Ichikawa	Koji Ichikawa	Koji Ichikawa
+Yasuhiro Kawashima	Yasuhiro Kawashima	Yasuhiro Kawashima
+Program Directed by	Programación dirigida por	Program Directed by
+JF2AJA/K.Mizuno	JF2AJA/K.Mizuno	JF2AJA/K.Mizuno
+Programmed by	Programado por	Programmed by
+ef/H.Fujita	ef/H.Fujita	ef/H.Fujita
+K.Takeuchi	K.Takeuchi	K.Takeuchi
+H.Miyoshi	H.Miyoshi	H.Miyoshi
+JH1NRR/T.Tsujioka	JH1NRR/T.Tsujioka	JH1NRR/T.Tsujioka
+Pictured by	Dibujos de	Pictured by
+Mari Miyazawa	Mari Miyazawa	Mari Miyazawa
+Music by	Música de	Music by
+Takeshi Yasuda	Takeshi Yasuda	Takeshi Yasuda
+Art Design by	Diseño artístico de	Art Design by
+Hideki Haruta	Hideki Haruta	Hideki Haruta
+Special thanks to	Gracias en especial a	Special thanks to
+Shiro Hirano	Shiro Hirano	Shiro Hirano
+Yusuke Nakajima	Yusuke Nakajima	Yusuke Nakajima
+Koichiro Mori	Koichiro Mori	Koichiro Mori
+Ultima and Lord British are	Ultima y Lord British son	Ultima and Lord British are
+Trademarks of	marcas registradas de	Trademarks of
+Richard A.Garriott	Richard A.Garriott	Richard A.Garriott
+ついに、 モンデインを たおした!!	¡¡Por fin has vencido a Mondain!!	At last you have defeated Mondain!!
+Push 'Reset Button' to Restart	Pulsa RESET para volver a empezar	Push 'Reset Button' to Restart
+msxmond.bin	msxmond.bin	msxmond.bin

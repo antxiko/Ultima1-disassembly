@@ -1,0 +1,314 @@
+# SPACE.COM
+D 0x0C66 0x0C76 nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x0C76 0x0C78 raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x0C78 0x0C7A oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x0C7A 0x0C7C sexo 0 hombre, 1 mujer
+D 0x0C7C 0x0C7E vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x0C7E 0x0C80 fuerza 
+D 0x0C80 0x0C82 agilidad 
+D 0x0C82 0x0C84 aguante 
+D 0x0C84 0x0C86 carisma 
+D 0x0C86 0x0C88 sabiduria 
+D 0x0C88 0x0C8A inteligencia 
+D 0x0C8A 0x0C8C dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x0C8C 0x0C8E experiencia 
+D 0x0C8E 0x0C90 comida 
+D 0x0C90 0x0C92 arma La que se lleva en la mano, de 0 a 15
+D 0x0C92 0x0C94 hechizo El que esta preparado, de 0 a 10
+D 0x0C94 0x0C96 armadura La que se lleva puesta, de 0 a 5
+D 0x0C96 0x0C98 transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x0C98 0x0C9A semilla La del azar, que nace al crear el personaje
+D 0x0C9A 0x0C9C x Columna del mapa, de 0 a 167
+D 0x0C9C 0x0C9E y Fila del mapa, de 0 a 155
+D 0x0C9E 0x0CA0 con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x0CA0 0x0CB2 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x0CB2 0x0CBA gemas Roja, verde, azul y blanca
+D 0x0CBA 0x0CC6 armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x0CC6 0x0CE6 armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x0CE6 0x0CFC hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x0CFC 0x0D0C transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x0D0C 0x0D0E naves_derribadas 
+D 0x0D0E 0x0D10 ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x0D10 0x0D12 cuantos_guardados 
+D 0x0D12 0x0D14 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x0D14 0x0D1A pasos_guardados_alto 
+D 0x0D1A 0x0F9A cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x0F9A 0x0F9C arg_ficha argv[1]: el numero del personaje, de 1 a 4
+D 0x014A 0x0C64 sectores Los 7 x 7 sectores, por columnas, 58 bytes cada uno: cazas enemigos, sol (x, y), base (x, y) y cuatro naves de 12 bytes: x, y, clase, combustible, escudo y rumbo
+D 0x0C64 0x0C66 color_chorro
+D 0x0F9C 0x0F9E mi_nave Cual de las cuatro del sector es la del jugador
+D 0x1200 0x1202 estrellas_modo 2 vista normal; 1 y 3, durante el salto
+D 0x1204 0x1206 estrella
+D 0x1256 0x1258 rumbo_pintado
+D 0x125E 0x1260 sitio
+D 0x1260 0x1262 velocidad De 0 a 9, en la vista de frente
+D 0x1262 0x1264 vel_x De -9 a 9, en la vista desde arriba
+D 0x1264 0x1266 vel_y
+D 0x1266 0x1268 motor_encendido
+D 0x1268 0x126A color_blanco
+D 0x126A 0x126C color_1
+D 0x126C 0x126E color_rojo
+D 0x126E 0x1270 color_texto
+D 0x1272 0x1274 repintar
+D 0x1274 0x1276 mira_dx
+D 0x1276 0x1278 mira_dy
+D 0x1278 0x127A mira_x
+D 0x127A 0x127C mira_y
+D 0x12D1 0x12D3 sector_x De 0 a 6; se empieza en el 3
+D 0x12D3 0x12D5 sector_y
+D 0x12D5 0x12D7 vista_de_frente 0 desde arriba, 1 desde la cabina
+D 0x12D9 0x12E7 caza_derecha
+D 0x12E7 0x12F5 caza_abajo
+D 0x12F5 0x1303 caza_izquierda
+D 0x1303 0x1311 caza_arriba
+D 0x1311 0x1329 atraque_x Donde se posa cada clase de nave en cada lado de la base
+D 0x1329 0x1341 atraque_y
+D 0x137B 0x17B3 dibujo_sol El sol, 30 x 18 puntos: 1 los rayos, amarillos; 2 el centro, rojo
+F 0x137B w30
+D 0x185C 0x1DFC dibujo_base La base, 36 x 20 puntos
+F 0x185C w36
+D 0x1E72 0x233A dibujo_tierra La Tierra, 34 x 18 puntos
+F 0x1E72 w34
+D 0x361A 0x362A gira A que rumbo se pasa al girar a cada lado
+D 0x3AC2 0x3AC4 caza_tamano De 0 (lejos) a 6
+D 0x3AC4 0x3AC6 en_salto
+D 0x3AC6 0x3AD8 pausas Cuadros de espera, segun la velocidad
+D 0x3ABA 0x3ABC caza_x
+D 0x3ABC 0x3ABE caza_y
+D 0x3ABE 0x3AC0 caza_x_antes
+D 0x3AC0 0x3AC2 caza_y_antes
+D 0x4A74 0x4A76 chorro_pintado
+D 0x56CF 0x56D1 cuadros_del_caza
+L 0x1341 raiz_cuadrada
+L 0x136C suena
+L 0x17B3 pinta_sol
+L 0x1DFC pinta_base
+L 0x233A pinta_tierra
+L 0x242F rumbo_al_salir
+L 0x2456 pinta_combustible
+L 0x24BA pinta_escudo
+L 0x251E combustible_lleno 1.000, 5.000 o 2.500, segun la clase de nave
+L 0x2540 escudo_lleno 1.000, 1.000 o 5.000
+L 0x2562 puerto_x
+L 0x25D3 puerto_y
+L 0x2644 escudo
+L 0x2676 gasta_escudo
+L 0x26DD golpe_en_el_escudo
+L 0x26ED combustible
+L 0x271F gasta_combustible
+L 0x2786 hace_un_sector Cazas de 1 a 3 en la mitad de los sectores, sol y base en 76 de cada 200
+L 0x2C5E hace_el_espacio Con la semilla del personaje: es siempre el mismo. En el centro, la Tierra
+L 0x2D81 vuelve_a_la_tierra
+L 0x2DC2 orden_desconocida
+L 0x2DD6 muere
+L 0x2DE8 espera_un_rato
+L 0x2E08 marco_del_letrero
+L 0x2E49 letrero_vacio
+L 0x2E64 letrero_texto
+L 0x2E72 redondea_a_miles
+L 0x2EAE reparte_velocidad_x
+L 0x2EE7 reparte_velocidad_y
+L 0x2F20 orden_vista V: de arriba a la cabina y al reves; con cazas en el sector no se vuelve
+L 0x310B mapa_caza
+L 0x31C7 mapa_base
+L 0x324C mapa_sol
+L 0x3300 mapa_vacio
+L 0x337A mapa_un_sector
+L 0x342A orden_mirar I: el mapa de los 49 sectores
+L 0x3576 orden_disparar
+L 0x358B orden_velocidad Las cifras, en la cabina: cada punto de cambio, 4 de combustible
+L 0x362A maniobra Desde arriba: gira, empuja o frena
+L 0x3916 orden_flecha
+L 0x39A9 no_vale
+L 0x39B2 orden_atacar
+L 0x39BF orden_subir
+L 0x39C9 orden_hechizo
+L 0x39D4 orden_soltar
+L 0x39DF orden_entrar
+L 0x39EA orden_coger
+L 0x39F4 orden_escalera
+L 0x3A00 orden_abrir
+L 0x3A0B orden_guardar
+L 0x3A25 orden_preparar
+L 0x3A33 orden_robar
+L 0x3A3E orden_hablar
+L 0x3A4E orden_forzar
+L 0x3A59 orden_bajar
+L 0x3A64 orden_centrar Espacio: en la cabina centra la mira
+L 0x3AD8 estrella_nueva
+L 0x3BA2 signo
+L 0x3BC3 pinta_mira
+L 0x3BFE mueve_estrellas
+L 0x3EA4 siembra_estrellas
+L 0x3EE8 cambia_de_sector
+L 0x412A orden_salto H: hiperespacio, 100 de combustible, al sector de al lado
+L 0x4381 as_del_espacio A los veinte cazas
+L 0x43BB dispara 10 de combustible; cada caza, 100 puntos de experiencia
+L 0x45A3 marco_de_cabina
+L 0x46C9 caza_nuevo
+L 0x46FB pinta_cabina
+L 0x4704 pinta_pantalla
+L 0x482E mira_el_sol A menos de 34 puntos a lo ancho y 18 a lo alto se quema
+L 0x496F mira_la_tierra
+L 0x4A76 punto_en_pantalla
+L 0x4AB1 chorro_lanzadera
+L 0x4F46 chorro_c
+L 0x5308 chorro_b
+L 0x5639 pinta_chorro
+L 0x56D1 signo_al_azar Nadie la llama en este programa
+L 0x56FA ataca_caza
+L 0x58AD turno_de_cabina
+L 0x5A83 vuelta_x
+L 0x5AB3 vuelta_y
+L 0x5AE3 choca
+L 0x5B7B atraca 500 peniques: combustible y escudo llenos, y se elige nave
+L 0x5D9C en_que_puerto
+L 0x5E59 nave_del_puerto
+L 0x5EFE turno
+L 0x6035 orden_ruido
+L 0x6087 pide_disco_del_juego
+L 0x6138 pide_disco_de_personajes
+L 0x61E9 cuenta_atras
+L 0x6238 principal
+L 0x64CD barra_de_abajo
+L 0x6510 barra_de_arriba
+L 0x654B lee_fichero
+L 0x658F escribe_fichero
+L 0x662F lee_personaje
+L 0x6685 graba_personaje
+L 0x66FA espera_espacio
+L 0x6750 dice
+L 0x6799 continente
+L 0x6804 pinta_vida
+L 0x6862 pinta_comida
+L 0x68C0 pinta_experiencia
+L 0x68FA pinta_dinero
+L 0x6934 pinta_marcador
+L 0x79F8 pagina_siguiente
+L 0x7A38 lista_de_cosas
+L 0x7AF1 orden_estado
+L 0x7DF5 copia_de_pantalla
+L 0x873B pinta_nave Y dice si choca con algo
+L 0x8862 pinta_caza
+L 0x8A13 punto
+L 0x8A5B punto_encima
+L 0x8B15 adorno_izquierdo
+L 0x8BBC pon_texto_vuelto
+L 0x8DCC siembra
+L 0x8F70 empieza_musica
+L 0x8F86 acaba_musica
+L 0x8F92 musica
+L 0x8FEB m_prepara
+L 0x8FEE m_calla
+L 0x8FF1 m_carga
+L 0x8FF4 m_toca
+L 0x8FF7 m_quita
+L 0xA3B1 aborta
+L 0xC0AB rsvstk
+D 0x8DF1 0x8E05 ruidos Las diez rutinas de ruido
+F 0x8DF1 w5
+L 0x8FFA m_nada_1
+L 0x8FFD m_nada_2
+L 0x9105 m_toca_ya
+L 0x911C m_quita_ya
+L 0x0100 arranque
+L 0x7E6C pon_rectangulo
+L 0x7E8E pon_rectangulo_bucle
+L 0x7EA5 pon_rectangulo_fin
+L 0x7EA8 vdp_estado
+L 0x7EB3 vdp_estado_espera
+L 0x7EBA vdp_estado_repone
+L 0x9023 m_calla_ya
+L 0x9039 m_carga_ya
+L 0x9042 m_busca_nombre
+L 0x9045 m_salta_nombre
+L 0x904C m_reintenta
+L 0x914C m_gancho
+L 0x9331 m_calla_canal
+L 0xC0DE bdos La funcion A de MSX-DOS
+L 0xC1D5 max
+L 0xC1DC min
+L 0xC385 largo_suma
+L 0xC444 valor_absoluto
+D 0x69A4 0x69C4 alcance_de_armas 
+F 0x69A4 w8
+D 0x69C4 0x69E4 nombres_de_armas 
+F 0x69C4 w8
+D 0x6A4F 0x6A57 nombres_de_razas 
+F 0x6A4F w8
+D 0x6A6D 0x6A75 nombres_de_oficios 
+F 0x6A6D w8
+D 0x6A8B 0x6A99 nombres_de_atributos 
+F 0x6A8B w8
+D 0x6AC3 0x6AD9 nombres_de_hechizos 
+F 0x6AC3 w8
+D 0x6B30 0x6B3C nombres_de_armaduras 
+F 0x6B30 w8
+D 0x6B60 0x6B70 nombres_de_transportes 
+F 0x6B60 w8
+D 0x6B98 0x6BA0 nombres_de_gemas 
+F 0x6B98 w8
+D 0x6BBE 0x6BC6 ficheros_de_personajes 
+F 0x6BBE w8
+D 0x6BF2 0x6C10 nombres_de_monstruos 
+F 0x6BF2 w8
+D 0x6C8E 0x6CA4 palabras_de_hechizos 
+F 0x6C8E w8
+D 0x6D24 0x6DCE nombres_de_sitios 
+F 0x6D24 w8
+D 0x722F 0x7237 nombres_de_continentes 
+F 0x722F w8
+D 0x7268 0x7278 nombres_de_princesas 
+F 0x7268 w8
+D 0x72C8 0x7778 gente_de_los_planos La misma lista que en TOWN.COM; aqui no la usa nadie
+F 0x72C8 w4
+D 0x7778 0x7784 dano_y_botin 
+F 0x7778 w8
+D 0x7784 0x77A2 vida_de_monstruos 
+F 0x7784 w8
+D 0x77A2 0x77D4 suelta_8201 
+F 0x77A2 w8
+D 0x77D4 0x77E4 alcanzan_al_jugador 
+F 0x77D4 w8
+D 0x77E4 0x77F4 pasos_por_racion 
+F 0x77E4 w8
+D 0x77F4 0x7804 premio_del_monumento 
+F 0x77F4 w8
+D 0x7804 0x7812 mensajes_de_paso 
+F 0x7804 w8
+D 0x7879 0x7883 nombres_de_rumbos 
+F 0x7879 w8
+D 0x789A 0x78A6 perspectiva_x Donde caen las esquinas del pasillo, a cada distancia
+F 0x789A w8
+D 0x78A6 0x78B2 perspectiva_y 
+F 0x78A6 w8
+D 0x78B2 0x78D2 secretas_a Las dieciseis casillas donde pueden ir las paredes con puerta secreta o los campos de fuerza
+F 0x78B2 w8
+D 0x78D2 0x78F2 secretas_b 
+F 0x78D2 w8
+D 0x78F2 0x7924 nombres_de_mazmorra Los veinticinco de las mazmorras
+F 0x78F2 w8
+D 0x5B5D 0x5B65 nombres_de_atraques Izquierda, derecha, arriba y abajo
+D 0x127C 0x1286 nombres_de_maniobras Desde arriba
+D 0x12B0 0x12BA nombres_de_miras Desde la cabina
+L 0x8EB5 ruido_0 Cuando: no se puede pasar, o choque
+L 0x8E05 ruido_1 Cuando: orden que no vale
+L 0x8E63 ruido_2 Cuando: golpe
+L 0x8E0A ruido_3 Cuando: ataca el enemigo
+L 0x8E81 ruido_4 Cuando: un paso
+L 0x8ECB ruido_5 Cuando: sale un hechizo
+L 0x8E46 ruido_6 Cuando: no sale el hechizo
+L 0x8ED2 ruido_7 Cuando: golpe o tiro del jugador
+L 0x8E97 ruido_8 Cuando: disparo en el espacio
+L 0x8E2E ruido_9 Cuando: el motor de la nave
+L 0xC3C4 largo_comparado
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x2C5E Los 49 sectores salen de la semilla del personaje: siempre los mismos.
+B 0x5B7B 500 peniques llenan el combustible y el escudo; sin armadura de vacio (4 o 5) se muere. Se puede cambiar de nave.
+B 0x43BB 10 de combustible. Cada caza da 100 de experiencia; con el que hace 20 se es as del espacio.
+B 0x56FA Tres de cada 200 turnos dispara, y uno de cada cuatro disparos da: quita 321 de escudo.
+B 0x5AE3 Quita un cuarto del escudo mas 5 y rebota.
+B 0x482E A menos de 34 puntos de lado y 18 de alto del sol, se arde.
+B 0x496F Solo la lanzadera (clase 0) puede bajar; con otra nave se muere.
+B 0x61E9 De 10 a 1; una tecla la salta.

@@ -1,0 +1,237 @@
+# GEN.COM: el menu, la creacion del personaje y la eleccion del que va a jugar. Los nombres y los comentarios son nuestros.
+L 0x0100 arranque
+L 0x0105 arranque_c La pila al final de la memoria, el recuperador de errores de disco a 0xD700 y la linea de ordenes acabada en cero
+L 0x0127 error_de_disco Se copia a 0xD700; MSX-DOS lo llama cuando falla el disco: apunta el error y decide si se reintenta
+L 0x013E ultimo_error El error de disco apuntado; lo borra
+L 0x04E9 espera_tecla Una tecla, con el cursor del color HL; no vuelve sin ella
+L 0x0590 marco_de_fuera Las lineas negras que redondean las esquinas del marco
+L 0x06CA marco Las cuatro barras del marco y su linea clara
+L 0x077D limpia_marco Vacia el interior y repasa la barra de arriba
+L 0x07C0 menu_principal
+L 0x089B pinta_atributo El valor del atributo HL (1 a 6) en su renglon
+L 0x08C3 elige_raza Y suma lo que da cada una
+L 0x0A80 elige_sexo
+L 0x0B92 elige_oficio Y suma lo que da cada uno
+L 0x0D41 pide_nombre Hasta diez letras
+L 0x0E2F titulo_del_marco El texto HL en la barra de arriba, entre dos adornos
+L 0x0E4E pitido
+L 0x0E54 pregunta_guardar
+L 0x0EC0 borra_flechas
+L 0x0EEE pon_flechas
+L 0x0F0A baja_atributo No baja de 10
+L 0x0F3D sube_atributo No pasa de 25, y hacen falta puntos por repartir
+L 0x0F7C atributo_de_arriba
+L 0x0F94 atributo_de_abajo
+L 0x0FAC pantalla_atributos
+L 0x11E3 crea_personaje
+L 0x15C0 busca_personajes Mira cuales de los cuatro ficheros estan en el disco y lee sus nombres
+L 0x162D pide_disco_del_juego
+L 0x16DE pide_disco_de_personajes
+L 0x178F pasa_la_partida Copia la ficha y el estado del mundo a la VRAM, desde la 0x1C334: asi la recibe el programa siguiente
+L 0x17BD lee_personaje
+L 0x1836 hueco_libre El primer sitio sin personaje, o -1
+L 0x185A lista_personajes
+L 0x18A9 elige_cual_borrar
+L 0x19F9 empieza_partida
+L 0x1A50 elige_personaje
+L 0x1BB7 principal
+L 0x1E8D marco_del_juego
+L 0x2009 vram_pon_byte
+L 0x202A copia_a_vram DE bytes de HL a la VRAM, desde la 0x1C000 + BC
+L 0x203F copia_de_vram
+L 0x2052 vram_direccion
+L 0x20AD disco_se_deja_escribir Crea y borra el fichero CHECKERS: 0 si el disco no deja
+L 0x20DC espera HL vueltas de 2.000
+L 0x20F5 ruido El numero HL de los diez que salen por el altavoz de las teclas
+L 0x210A ruido_fin
+L 0x21FC altavoz El bit 7 del registro C del PPI: el chasquido de las teclas
+L 0x2209 azar Un numero de HL a DE, los dos incluidos; DE no pasa de 255
+L 0x2241 numero_del_reloj Un numero sacado de la hora
+L 0x226C borra_mensajes
+L 0x229C borra_pantalla
+L 0x22BB adorno_izquierdo
+L 0x22C2 adorno_derecho
+L 0x22F1 pon_numero HL con DE cifras; C es lo que se pone en vez de los ceros de delante, y el color va en la pila
+L 0x2362 pon_texto El texto HL, del color DE, donde este el cursor
+L 0x2384 pon_letra La letra A
+L 0x239D pon_letra_quieta La letra A, sin mover el cursor
+L 0x23B2 dibuja_letra Lee sus 16 bytes de la VRAM 0x1D400 y la pinta punto a punto
+L 0x2431 elige_color
+L 0x2436 atras
+L 0x243C situa El cursor en la columna HL y el renglon DE
+L 0x24EB linea De (HL, DE) a (BC, pila), del color de la pila
+L 0x2598 linea_desde_la_ultima
+L 0x25BC rellena El rectangulo de (HL, DE) a (BC, pila), del color de la pila
+L 0x2654 punto
+L 0x269C punto_encima
+L 0x26AF lee_punto
+L 0x26ED espera_orden
+L 0x2705 vdp_estado_bis
+L 0x2723 orden_vdp Los 15 registros de una orden de copiar, desde HL
+L 0x2747 lee_rectangulo De la pantalla a la memoria, con sus medidas delante
+L 0x2795 pon_rectangulo De la memoria DE a la pantalla, con la orden de HL
+L 0x27D0 vdp_estado El registro de estado A
+L 0x27D9 vdp_libre Espera a que acabe la orden anterior
+L 0x27E7 vdp_paleta_0
+L 0x27F5 nada
+L 0x27F6 lee_tecla Una tecla, o 0: 1 derecha, 2 izquierda, 3 arriba, 4 abajo. Pinta el cursor
+L 0x2884 vacia_teclado
+L 0x2892 quita_teclas_de_funcion Las deja vacias, menos F10, que da 0xFE y cambia de letras
+L 0x2BD4 devuelve_letra De la biblioteca de MSX-C: lee la linea de ordenes
+L 0x2BDD lee_letra_de_la_linea
+L 0x2C31 salta_blancos
+L 0x2C3F lee_palabra
+L 0x2D0F sin_unidad
+L 0x2D35 _exit exit() de MSX-C, con las tuberias de la linea de ordenes
+L 0x2E13 aborta
+L 0x2E19 al_acabar
+L 0x2E55 _main Prepara argc y argv, abre la entrada y la salida y llama a principal
+L 0x302D compara_cadenas_indirecto
+L 0x303E casa_letra
+L 0x3109 casa_nombre
+L 0x31D4 expande_comodines
+L 0x33DF mensaje_de_error
+L 0x33F8 execv
+L 0x3581 execl Carga otro programa del disco y le da el mando
+L 0x358F cierra_todo
+L 0x35DB fwrite
+L 0x3645 fread
+L 0x36AB freopen
+L 0x36DC fclose
+L 0x3729 fopen
+L 0x376C abre_en
+L 0x38DA fseek
+L 0x3928 getc
+L 0x39F1 fgetc
+L 0x3A21 ungetc
+L 0x3A74 putc
+L 0x3B48 fputc
+L 0x3B63 fflush
+L 0x3C32 pide_buffer
+L 0x3C98 rename
+L 0x3D15 unlink
+L 0x3D58 lseek
+L 0x3EAE write
+L 0x4018 read
+L 0x4241 lee_del_teclado
+L 0x42CC close
+L 0x432A creat
+L 0x43A1 open
+L 0x4425 es_dispositivo
+L 0x4439 nombre_a_fcb
+L 0x452A trozo_de_nombre
+L 0x45C6 que_dispositivo
+L 0x4673 mismo_nombre
+L 0x46A0 fcb_de
+L 0x46C8 suelta_fcb
+L 0x46F4 fcb_nuevo
+L 0x474B kbhit
+L 0x4760 getch
+L 0x4774 mira_control_c
+L 0x479A putch
+L 0x48EF free
+L 0x49F6 alloc
+L 0x4AD2 sbrk
+L 0x4B0D rsvstk
+L 0x4B11 ejecuta_cargado Se copia aparte: lee el programa nuevo sobre el viejo y salta a 0x0100
+L 0x4B40 bdos La funcion A de MSX-DOS
+L 0x4B50 cambia_trozos
+L 0x4B61 qsort
+L 0x4BEC qsort_cambia
+L 0x4C37 max
+L 0x4C3E min
+L 0x4C45 tolower
+L 0x4C4E toupper
+L 0x4C57 strlen
+L 0x4C69 strcpy
+L 0x4C76 strcmp
+L 0x4C94 copia_memoria BC bytes de HL a DE
+L 0x4CA4 rellena_memoria DE bytes desde HL con C
+L 0x4CB3 largo_guarda
+L 0x4CC2 largo_mete
+L 0x4CD1 largo_resto
+L 0x4D03 largo_divide
+L 0x4D2F largo_division
+L 0x4D7B largo_divide_sin_signo
+L 0x4D89 largo_multiplica
+L 0x4DE7 largo_suma
+L 0x4DEB largo_suma_en
+L 0x4E0B largo_compara
+L 0x4E1D largo_compara_sin_signo
+L 0x4E26 largo_comparado
+L 0x4E33 largo_compara_bytes
+L 0x4E45 largo_cambia_signo_pila
+L 0x4E49 largo_cambia_signo
+L 0x4E5F compara_bc_con_signo HL con BC: acarreo si HL es menor
+L 0x4E6D compara_con_signo HL con DE: acarreo si HL es menor
+L 0x4E7B divide HL entre DE, con signo; el resto, en DE
+L 0x4E96 valor_absoluto
+L 0x4E99 cambia_signo
+L 0x4EA1 divide_sin_signo HL entre DE; el resto, en DE
+L 0x4EC2 multiplica HL por DE
+L 0x4ED6 mete_en_pila_6
+L 0x4EDC mete_en_pila_4
+L 0x4EE2 mete_en_pila
+L 0x4EEF pila_8
+L 0x4EF5 pila_6
+L 0x4EFB pila_4
+D 0x0103 0x0105 error_de_disco_ultimo Lo que apunto error_de_disco
+D 0x014A 0x015A nombre El nombre del personaje. Aqui empieza la ficha, 180 bytes, que es lo primero que se graba
+D 0x015A 0x015C raza 0 humano, 1 elfo, 2 enano, 3 bobbit
+D 0x015C 0x015E oficio 0 guerrero, 1 clerigo, 2 mago, 3 ladron
+D 0x015E 0x0160 sexo 0 hombre, 1 mujer
+D 0x0160 0x0162 vida Los puntos de vida. Los seis atributos que siguen se nombran tambien desde aqui: vida[1] a vida[6]
+D 0x0162 0x0164 fuerza
+D 0x0164 0x0166 agilidad
+D 0x0166 0x0168 aguante
+D 0x0168 0x016A carisma
+D 0x016A 0x016C sabiduria
+D 0x016C 0x016E inteligencia
+D 0x016E 0x0170 dinero En peniques: 10 son una moneda de plata y 100 una de oro
+D 0x0170 0x0172 experiencia 
+D 0x0172 0x0174 comida 
+D 0x0174 0x0176 arma La que se lleva en la mano, de 0 a 15
+D 0x0176 0x0178 hechizo El que esta preparado, de 0 a 10
+D 0x0178 0x017A armadura La que se lleva puesta, de 0 a 5
+D 0x017A 0x017C transporte 0 a pie, 1 caballo, 2 carro, 3 balsa, 4 fragata, 5 aeromovil, 6 lanzadera, 7 maquina del tiempo
+D 0x017C 0x017E semilla La del azar, que nace al crear el personaje
+D 0x017E 0x0180 x Columna del mapa, de 0 a 167
+D 0x0180 0x0182 y Fila del mapa, de 0 a 155
+D 0x0182 0x0184 con_ruido 0 si el jugador ha quitado los ruidos con la N
+D 0x0184 0x0196 misiones Una por rey: 0 sin pedir, 1 cumplida, -1 encargada
+D 0x0196 0x019E gemas Roja, verde, azul y blanca
+D 0x019E 0x01AA armaduras Cuantas hay de cada una; la 0, la piel, vale -1: siempre se tiene
+D 0x01AA 0x01CA armas Cuantas hay de cada una; la 0, las manos, vale -1
+D 0x01CA 0x01E0 hechizos Cuantos hay de cada uno; el 0, rezar, vale -1
+D 0x01E0 0x01F0 transportes Cuantos hay de cada uno; el 0, a pie, vale -1
+D 0x01F0 0x01F2 naves_derribadas 
+D 0x01F2 0x01F4 ultimo_monumento El ultimo que se ha visitado: dos veces seguidas no da nada
+D 0x01F4 0x01F6 cuantos_guardados 
+D 0x01F6 0x01F8 pasos_guardados Los turnos jugados (32 bits, con los dos bytes que siguen)
+D 0x01F8 0x01FE pasos_guardados_alto 
+D 0x01FE 0x047E cosas Lo que hay suelto por el mundo, 40 fichas de 16 bytes: casilla que se pinta, terreno de debajo, x, y, vida y seis bytes sin usar. La 0 es el jugador; de la 19 a la 47, monstruos; de la 11 a la 18, transportes aparcados
+D 0x2112 0x2126 ruidos Las diez rutinas de ruido
+F 0x2112 w5
+L 0x4F08 pila_n
+D 0x0505 0x050D nombres_de_razas 
+F 0x0505 w8
+D 0x0524 0x052C nombres_de_oficios 
+F 0x0524 w8
+D 0x0554 0x055C ficheros_de_personajes 
+F 0x0554 w8
+D 0x054C 0x0554 hay_personaje 
+F 0x054C w8
+L 0x2264 siembra Nadie la llama en este programa
+L 0x21D8 ruido_0 Cuando: no se puede pasar, o choque
+L 0x2126 ruido_1 Cuando: orden que no vale
+L 0x2186 ruido_2 Cuando: golpe
+L 0x21EE ruido_3 Cuando: ataca el enemigo
+L 0x21A4 ruido_4 Cuando: un paso
+L 0x212B ruido_5 Cuando: sale un hechizo
+L 0x2169 ruido_6 Cuando: no sale el hechizo
+L 0x21F5 ruido_7 Cuando: golpe o tiro del jugador
+L 0x21BA ruido_8 Cuando: disparo en el espacio
+L 0x214C ruido_9 Cuando: el motor de la nave
+
+# --- las reglas, a la cabeza de cada rutina
+B 0x20AD Escribe CHECKERS en el disco para saber si se puede guardar.

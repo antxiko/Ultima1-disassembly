@@ -1,0 +1,13 @@
+0x0100   # el arranque: MSX-DOS carga el fichero aqui y salta
+!skip 0xB1AB 2   # saca_de_pila: detras de cada llamada va, en linea, la distancia en la pila
+0x99BA   # rutina sin ninguna llamada en este programa
+0x9A1A   # rutina sin ninguna llamada en este programa
+0xB099   # rutina sin ninguna llamada en este programa
+0xB0AB   # rutina sin ninguna llamada en este programa
+0xB0D2   # rutina sin ninguna llamada en este programa
+0xB0F5   # rutina sin ninguna llamada en este programa
+0xB261   # rutina sin ninguna llamada en este programa
+0xB2DE   # rutina sin ninguna llamada en este programa
+0xB2E1   # rutina sin ninguna llamada en este programa
+0xB418   # rutina sin ninguna llamada en este programa
+0xB436   # rutina sin ninguna llamada en este programa
